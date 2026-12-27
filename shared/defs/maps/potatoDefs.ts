@@ -168,7 +168,7 @@ const mapDef: PartialMapDef = {
             { name: "flare_gun_webley", count: 1, weight: 0.5 },
         ],
         tier_refrigerator: [
-            { name: "", count: 1, weight: 5 },
+            { name: "", count: 1, weight: 3 },
             { name: "potato_revolver", count: 1, weight: 1 },
         ],
     },

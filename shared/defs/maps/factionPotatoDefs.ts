@@ -364,7 +364,7 @@ const mapDef: PartialMapDef = {
             { name: "tomato", count: 30, weight: 0.5 },
         ],
         tier_refrigerator: [
-            { name: "", count: 1, weight: 5 },
+            { name: "", count: 1, weight: 3 },
             { name: "potato_revolver", count: 1, weight: 1 },
         ],
     },
