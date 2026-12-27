@@ -363,6 +363,10 @@ const mapDef: PartialMapDef = {
             { name: "potato", count: 30, weight: 0.5 },
             { name: "tomato", count: 30, weight: 0.5 },
         ],
+        tier_refrigerator: [
+            { name: "", count: 1, weight: 5 },
+            { name: "potato_revolver", count: 1, weight: 1 },
+        ],
     },
     mapGen: {
         densitySpawns: [
