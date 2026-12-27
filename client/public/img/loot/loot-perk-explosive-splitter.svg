@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 33.866666 33.866666"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="loot-perk-explosive-splitter.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#878787"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="3.8954759"
+     inkscape:cx="42.998598"
+     inkscape:cy="82.788345"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path1"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       d="M 15.73134 2.7491862 L 12.984737 12.476758 L 8.8614746 11.846305 A 4.7306762 4.7306762 0 0 1 8.9808472 12.75116 A 4.7306762 4.7306762 0 0 1 8.9214193 13.240019 L 14.160893 14.04152 L 16.022795 7.448641 L 18.388542 13.553695 L 23.864176 11.855607 L 21.851896 16.417603 L 25.956555 17.307987 L 21.526335 18.562691 C 21.526335 18.562691 25.101797 22.155754 24.918376 22.155754 C 24.734957 22.155754 19.901111 21.09587 19.901111 21.09587 L 21.384224 25.862504 A 4.3944855 4.3944855 0 0 1 22.297864 25.598437 L 21.453988 22.884908 C 21.453988 22.884908 28.586013 24.448637 28.856637 24.448637 C 29.127264 24.448637 23.851774 19.147668 23.851774 19.147668 L 30.388326 17.296102 L 24.332365 15.982487 L 26.229407 11.680941 A 4.7306762 4.7306762 0 0 1 24.13031 10.235034 L 19.222599 11.756905 L 15.73134 2.7491862 z M 8.8165161 13.947986 A 4.7306762 4.7306762 0 0 1 7.810376 15.861564 L 9.5420532 18.111556 L 3.4783407 23.00118 L 11.290267 22.377962 L 9.5658244 31.021362 L 16.694588 24.670846 L 19.752283 27.010238 A 4.3944855 4.3944855 0 0 1 21.342367 25.876457 L 16.675468 22.306132 L 11.843722 26.610262 L 13.012642 20.752222 L 7.7178752 21.174418 L 11.827702 17.860409 L 8.8165161 13.947986 z " />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       d="m 15.029389,15.620737 1.057196,-3.74381 1.343514,3.466939 3.109158,-0.964198 -1.142485,2.590386 2.3309,0.505601 -2.515765,0.712532 c 0,0 2.030403,2.040278 1.926245,2.040278 -0.104154,0 -2.849087,-0.601782 -2.849087,-0.601782 l 0.852502,2.740973 -2.68429,-2.053713 -2.743651,2.444231 0.663577,-3.326642 -3.006642,0.239892 2.333838,-1.881958 -2.068636,-2.687698 z"
+       id="path3"
+       sodipodi:nodetypes="cccccccsccccccccc" />
+    <path
+       id="path4"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       d="M 0.88858853,0.67914212 10.502989,8.2817788 6.3843771,0.67914212 Z" />
+    <path
+       id="path5"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       d="M 8.9333047,24.494112 1.154633,29.015348 v 4.078206 z" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       d="m 24.174146,24.312401 8.871134,8.700742 -0.006,-3.21782 z"
+       id="path6"
+       sodipodi:nodetypes="cccc" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       id="path7"
+       cx="27.999836"
+       cy="6.9639397"
+       r="4.0823092" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       id="circle7"
+       cx="4.2504034"
+       cy="12.751215"
+       r="3.7221053" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       id="circle8"
+       cx="23.029024"
+       cy="29.896915"
+       r="3.4819694" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       d="m 20.267464,8.1646179 1.777005,-7.44421045 h 2.785576 z"
+       id="path11" />
+    <path
+       id="path12"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:20"
+       d="m 33.474678,12.478308 -7.155871,2.842204 7.155871,-0.13901 z" />
+  </g>
+</svg>

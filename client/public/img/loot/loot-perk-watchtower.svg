@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="loot-perk-watchtower.svg"
+   width="128"
+   height="128"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#616161"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.5097656"
+     inkscape:cx="256"
+     inkscape:cy="256"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <g
+     class=""
+     id="g1">
+    <path
+       d="m 256,32 -96,48 h 23 v 71 h -32 v 50 h 30.945 l -26.585,239.244 -0.653,0.477 0.522,0.72 -4.175,37.566 -0.994,8.945 17.89,1.99 0.995,-8.946 L 171.61,457 h 168.78 l 2.665,23.994 0.994,8.945 17.89,-1.99 -0.995,-8.944 -4.174,-37.567 0.523,-0.72 -0.654,-0.476 L 330.054,201 H 361 V 151 H 329 V 80 h 23 z m -48,64 h 32 v 48 h -32 z m 64,0 h 32 v 48 h -32 z m -103,73 h 14 v 14 h -14 z m 32,0 h 14 v 14 h -14 z m 32,0 h 14 v 14 h -14 z m 32,0 h 14 v 14 h -14 z m 32,0 h 14 v 14 h -14 z m 32,0 h 14 v 14 h -14 z m -113.328,32 h 80.656 L 256,236.848 Z m -16.65,9.283 L 240.33,247 h -45.385 l 4.08,-36.717 z m 113.955,0 4.08,36.717 H 271.672 Z M 192.945,265 h 31.383 l -34.822,30.953 3.44,-30.953 z m 58.477,0 h 9.156 l 51.75,46 H 199.672 Z m 36.25,0 h 31.383 l 3.44,30.953 L 287.67,265 Z m -83.994,64 H 308.322 L 256,367.053 Z m -18.8,8.586 51.445,37.414 h -55.6 l 4.157,-37.414 z m 142.243,0 4.157,37.414 h -55.6 l 51.444,-37.414 z M 178.724,393 h 41.6 l -45.26,32.914 z m 72.205,0 h 10.144 l 63.25,46 H 187.678 l 63.25,-46 z m 40.75,0 h 41.6 l 3.658,32.914 L 291.678,393 Z"
+       fill="#ffffff"
+       fill-opacity="1"
+       id="path1" />
+  </g>
+</svg>

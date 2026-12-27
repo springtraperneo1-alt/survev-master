@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="loot-perk-bonushp-stims.svg"
+   width="128"
+   height="128"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#7a7a7a"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.135131"
+     inkscape:cx="122.94327"
+     inkscape:cy="135.58887"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1" />
+  <g
+     class=""
+     transform="translate(0,-24)"
+     id="g1">
+    <path
+       id="path1"
+       d="M 236.79743,73 C 173.92243,73 144.88399,84.945562 131.52399,99.976562 119.89199,113.06256 118.20406,130.827 117.93805,151 h 30.42969 c 1.634,-13.963 7.31631,-26.43763 19.44531,-34.51562 C 182.50406,106.70238 204.05043,103 236.79743,103 c 32.753,0 54.30719,3.73806 68.99219,13.53906 12.115,8.084 17.79169,20.54694 19.42969,34.46094 h 30.4375 c -0.266,-20.173 -1.95394,-37.93744 -13.58594,-51.023438 C 328.71087,84.945562 299.67243,73 236.79743,73 Z m -135,94 v 16 h 62 v -16 z m 208,0 v 16 h 62 V 167 Z M 81.46875,201 C 67.60275,201 53.238,207.83906 42.5,218.41406 31.762,228.99006 25,243 25,256 v 192 c 0,14.5 3.482188,23.75381 9.367188,29.63281 C 40.250188,483.50981 49.5295,487 64.0625,487 h 302.10938 c 2.45015,-1.35859 4.58383,-2.94968 6.36718,-4.80469 5.838,-6.07051 9.33593,-15.65009 9.33594,-30.625 V 253.28125 c 0,-13.42578 -6.78119,-27.94125 -17.36719,-38.875 C 358.99477,208.71318 352.54185,204.12586 345.78906,201 Z m 285.82031,0 c 6.75279,3.12586 13.20571,7.71318 18.71875,13.40625 10.586,10.93375 17.36719,25.44922 17.36719,38.875 v 198.28906 c -10e-6,14.97491 -3.49794,24.55449 -9.33594,30.625 -1.78335,1.85501 -3.91703,3.4461 -6.36718,4.80469 h 60.78124 c 14.253,0 23.38175,-3.46475 29.21876,-9.34375 C 483.50988,471.77825 487,462.5 487,448 V 256 c 0,-13 -6.77338,-27.05362 -17.35938,-37.64062 C 459.05363,207.77337 445,201 432,201 Z m -191.64062,55 h 64 v 64 h 64 v 64 h -64 v 64 h -64 v -64 h -64 v -64 h 64 z"
+       style="fill:#ffffff;fill-opacity:1"
+       sodipodi:nodetypes="sccccsccccsccccccccccscsssscccsccsccscccscsscscccccccccccccc" />
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="176"
+   height="176"
+   viewBox="0 0 46.566666 46.566666"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="role-last-man.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.3793991"
+     inkscape:cx="-104.0308"
+     inkscape:cy="172.17642"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g1"
+       transform="translate(0,1.6382395)">
+      <path
+         style="fill:#ededed;fill-opacity:1;stroke:#282828;stroke-width:3.00999;stroke-dasharray:none;stroke-opacity:1"
+         inkscape:connector-curvature="0"
+         id="path1"
+         d="M 23.284222,40.288797 12.764065,32.937711 c 0,0 -3.5064062,-16.180787 -8.7660196,-28.7658401 L 23.284222,13.161193 42.568538,4.1718709 C 37.308923,16.756924 33.802516,32.937711 33.802516,32.937711 Z"
+         sodipodi:nodetypes="ccccccc" />
+      <path
+         style="fill:#ededed;fill-opacity:1;stroke:#282828;stroke-width:3.01;stroke-dasharray:none;stroke-opacity:1"
+         inkscape:connector-curvature="0"
+         id="path885"
+         d="m 23.283817,33.900378 -5.94223,-4.092745 c 0,0 -1.980567,-9.008716 -4.95142,-16.015493 l 10.89365,5.004841 10.892601,-5.004841 c -2.970853,7.006777 -4.951422,16.015493 -4.951422,16.015493 z"
+         sodipodi:nodetypes="ccccccc" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="200"
+   height="200"
+   viewBox="0 0 52.916665 52.916666"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="proj-starstorm.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#6b6b6b"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="2.7545174"
+     inkscape:cx="-10.70968"
+     inkscape:cy="114.53912"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path1"
+       style="fill:none;stroke:#ffffff;stroke-width:2.25994;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:transform-center-x="-0.072544504"
+       inkscape:transform-center-y="-0.060430956"
+       d="M 18.027952 -1.1176692 L 12.320311 11.708736 L 7.1133137 10.776968 L 7.3732827 11.396454 L -1.7296965 10.469764 L 6.639581 21.824128 L -1.7322353 33.380079 L 7.4230424 32.31629 L 7.1117904 33.071351 L 12.348745 32.001469 L 18.031507 44.739521 L 23.648768 31.964909 L 29.109134 32.988584 L 28.826316 32.31629 L 38.006473 33.29528 L 29.570173 21.878968 L 38.008504 10.384965 L 28.830378 11.364464 L 29.110149 10.694201 L 23.648768 11.718383 L 18.027952 -1.1176692 z "
+       transform="matrix(1.0177493,0,0,1.0177027,7.9967093,4.2623288)" />
+    <path
+       sodipodi:type="star"
+       style="fill:none;stroke:#ffffff;stroke-width:4.32022;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       id="path2"
+       inkscape:flatsided="false"
+       sodipodi:sides="6"
+       sodipodi:cx="18.066898"
+       sodipodi:cy="21.870457"
+       sodipodi:r1="22.906895"
+       sodipodi:r2="11.453447"
+       sodipodi:arg1="0.52359878"
+       sodipodi:arg2="1.0471976"
+       inkscape:rounded="0"
+       inkscape:randomized="0.005"
+       d="M 38.00624,33.295284 23.733085,31.773004 18.031451,44.739571 12.239564,31.756936 -1.7321442,33.380321 6.6395414,21.82397 -1.7298822,10.469999 12.238563,11.892148 18.027951,-1.1174154 23.732084,11.908216 38.008502,10.384962 29.569988,21.879148 Z"
+       inkscape:transform-center-x="-0.037640868"
+       inkscape:transform-center-y="-0.031870377"
+       transform="matrix(0.52807496,0,0,0.53672115,16.848537,14.778188)" />
+  </g>
+</svg>

@@ -1,0 +1,528 @@
+{
+  "type": "building",
+  "map": {
+    "display": true,
+    "color": 6429724,
+    "scale": 1
+  },
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "mapObstacleBounds": [
+    {
+      "type": 1,
+      "min": {
+        "x": -19,
+        "y": -17.5
+      },
+      "max": {
+        "x": 19,
+        "y": 17.5
+      }
+    }
+  ],
+  "zIdx": 1,
+  "floor": {
+    "surfaces": [
+      {
+        "type": "house",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -14.5,
+              "y": -13
+            },
+            "max": {
+              "x": 14.5,
+              "y": 13
+            }
+          }
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-building-house-floor-01.img",
+        "pos": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      },
+      {
+        "sprite": "map-building-porch-01.img",
+        "pos": {
+          "x": -1,
+          "y": 14.5
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215,
+        "rot": 0
+      },
+      {
+        "sprite": "map-building-porch-01.img",
+        "pos": {
+          "x": 0,
+          "y": -14.5
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215,
+        "rot": 2
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": -14.5,
+            "y": -13
+          },
+          "max": {
+            "x": 14.5,
+            "y": 13
+          }
+        },
+        "zoomOut": {
+          "type": 1,
+          "min": {
+            "x": -16.5,
+            "y": -15
+          },
+          "max": {
+            "x": 16.5,
+            "y": 15
+          }
+        }
+      }
+    ],
+    "vision": {
+      "dist": 5.5,
+      "width": 2.75,
+      "linger": 0.5,
+      "fadeRate": 6
+    },
+    "imgs": [
+      {
+        "sprite": "map-building-house-ceiling.img",
+        "scale": 0.667,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "mapObjects": [
+    {
+      "type": "brick_wall_ext_12",
+      "pos": {
+        "x": -9,
+        "y": 13
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "brick_wall_ext_14",
+      "pos": {
+        "x": 8,
+        "y": 13
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "house_door_01",
+      "pos": {
+        "x": 1,
+        "y": 13.25
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "brick_wall_ext_5",
+      "pos": {
+        "x": -14.5,
+        "y": 10
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "brick_wall_ext_10",
+      "pos": {
+        "x": -14.5,
+        "y": -0.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "brick_wall_ext_4",
+      "pos": {
+        "x": -14.5,
+        "y": -10.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "house_window_01",
+      "pos": {
+        "x": -14.75,
+        "y": 6
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "house_window_01",
+      "pos": {
+        "x": -14.75,
+        "y": -7
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "brick_wall_ext_5",
+      "pos": {
+        "x": -12.5,
+        "y": -13
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "brick_wall_ext_5",
+      "pos": {
+        "x": -4.5,
+        "y": -13
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "brick_wall_ext_5",
+      "pos": {
+        "x": 4.5,
+        "y": -13
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "brick_wall_ext_5",
+      "pos": {
+        "x": 12.5,
+        "y": -13
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "house_window_01",
+      "pos": {
+        "x": -8.5,
+        "y": -13.25
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": "house_window_01",
+      "pos": {
+        "x": 8.5,
+        "y": -13.25
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": "house_door_01",
+      "pos": {
+        "x": -2,
+        "y": -13.25
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": "brick_wall_ext_8",
+      "pos": {
+        "x": 14.5,
+        "y": 8.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "brick_wall_ext_9",
+      "pos": {
+        "x": 14.5,
+        "y": -3
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "brick_wall_ext_2",
+      "pos": {
+        "x": 14.5,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "house_window_01",
+      "pos": {
+        "x": 14.75,
+        "y": -9
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "house_window_01",
+      "pos": {
+        "x": 14.75,
+        "y": 3
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "house_wall_int_9",
+      "pos": {
+        "x": -9.5,
+        "y": -1
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "house_wall_int_5",
+      "pos": {
+        "x": 4.5,
+        "y": -6
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "house_wall_int_9",
+      "pos": {
+        "x": 9.5,
+        "y": -4
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "house_wall_int_8",
+      "pos": {
+        "x": 5.5,
+        "y": 8.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "house_wall_int_4",
+      "pos": {
+        "x": 8,
+        "y": 7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "house_door_01",
+      "pos": {
+        "x": 4.5,
+        "y": -12.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "house_door_01",
+      "pos": {
+        "x": 6,
+        "y": 2.5
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "house_door_01",
+      "pos": {
+        "x": 14,
+        "y": 7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "house_column_1",
+      "pos": {
+        "x": 6,
+        "y": 3.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "house_column_1",
+      "pos": {
+        "x": 6,
+        "y": -2.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "toilet_01": 5,
+        "toilet_02": 1
+      },
+      "pos": {
+        "x": 8,
+        "y": 10
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "stand_01",
+      "pos": {
+        "x": 12.25,
+        "y": -2
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": {
+        "drawers_01": 7,
+        "drawers_02": 1
+      },
+      "pos": {
+        "x": 7.75,
+        "y": -6
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "stand_01",
+      "pos": {
+        "x": -12.25,
+        "y": -3
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "table_01",
+      "pos": {
+        "x": -11.25,
+        "y": 1.75
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "oven_01",
+      "pos": {
+        "x": -7,
+        "y": 11
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "refrigerator_01",
+      "pos": {
+        "x": -7,
+        "y": 1
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "bush_02",
+      "pos": {
+        "x": -12,
+        "y": -10.5
+      },
+      "scale": 1,
+      "ori": 0,
+      "ignoreMapSpawnReplacement": true
+    },
+    {
+      "type": "",
+      "pos": {
+        "x": 4.5,
+        "y": -15.5
+      },
+      "scale": 0.9,
+      "ori": 0
+    },
+    {
+      "type": "",
+      "pos": {
+        "x": -5.25,
+        "y": 15.5
+      },
+      "scale": 0.9,
+      "ori": 2
+    },
+    {
+      "type": "loot_tier_1",
+      "pos": {
+        "x": 0,
+        "y": 4.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "",
+      "pos": {
+        "x": -10.25,
+        "y": -8.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "",
+      "pos": {
+        "x": -10,
+        "y": -8.75
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "",
+      "pos": {
+        "x": -9.75,
+        "y": -8.25
+      },
+      "scale": 1,
+      "ori": 0
+    }
+  ],
+  "stand": "stand_01"
+}

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="40"
+   height="200"
+   viewBox="0 0 10.583334 52.916666"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="gun-m960-01.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="2.7545174"
+     inkscape:cx="-48.46584"
+     inkscape:cy="82.5916"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       d="m 5.2917084,13.680979 c -0.6027398,0 -1.2053996,0.40866 -1.3950961,1.225957 -0.379393,1.634594 -1.395096,30.235021 -1.395096,33.50421 0,3.269189 0.0063,1.311834 1.395096,2.562213 1.311517,1.1808 1.4786751,1.1808 2.7901921,0 1.3616215,-1.22591 1.395096,0.706976 1.395096,-2.562213 0,-3.269189 -1.0157029,-31.869616 -1.395096,-33.50421 -0.1896965,-0.817297 -0.7923562,-1.225957 -1.395096,-1.225957 z"
+       style="fill:#202020;fill-opacity:1;stroke:#000000;stroke-width:2.11667;stroke-linecap:round;stroke-dasharray:none;paint-order:fill markers stroke"
+       id="path2"
+       sodipodi:nodetypes="ssssssss" />
+    <path
+       d="m 2.1698934,28.965302 v 18.520833 c 2.1834454,1.27829 4.2405398,0.977193 6.2435465,0 V 28.965302 c -2.1657679,-1.099614 -4.2587404,-1.252889 -6.2435465,0 z"
+       style="fill:#2d2d2d;fill-opacity:1;stroke:#000000;stroke-width:2.11667;stroke-linecap:round;paint-order:fill markers stroke"
+       id="path3"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       d="m 5.0626211,10.231685 v 3.07468 h 0.4580912 v -3.07468 c -0.1789863,-0.08166 -0.3246976,-0.05996 -0.4580912,0 z"
+       style="fill:#ffffff;stroke:#000000;stroke-width:2.11667;stroke-linecap:round;paint-order:fill markers stroke"
+       id="path4"
+       sodipodi:nodetypes="ccccc" />
+    <rect
+       style="fill:#2d2d2d;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+       id="rect4"
+       width="0.1440815"
+       height="19.306921"
+       x="5.2196259"
+       y="28.610126" />
+  </g>
+</svg>

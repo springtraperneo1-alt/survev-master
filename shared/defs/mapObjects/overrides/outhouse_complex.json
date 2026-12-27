@@ -1,0 +1,213 @@
+{
+  "type": "building",
+  "map": {
+    "display": true,
+    "color": 16578281,
+    "scale": 0.6
+  },
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "mapObstacleBounds": [
+    {
+      "type": 1,
+      "min": {
+        "x": -35,
+        "y": -35
+      },
+      "max": {
+        "x": 35,
+        "y": 35
+      }
+    }
+  ],
+  "zIdx": 1,
+  "floor": {
+    "surfaces": [
+      {
+        "type": "tile",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -15.5,
+              "y": -15.5
+            },
+            "max": {
+              "x": 15.5,
+              "y": 15.5
+            }
+          }
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-building-outhouse-complex-floor-01.img",
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [],
+    "imgs": []
+  },
+  "mapObjects": [
+    {
+      "type": "outhouse_large",
+      "pos": {
+        "x": 0,
+        "y": 13
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "outhouse_large",
+      "pos": {
+        "x": 0,
+        "y": -13
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "outhouse_complex_fence_side",
+      "pos": {
+        "x": 15,
+        "y": 12.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "outhouse_complex_fence_side",
+      "pos": {
+        "x": 15,
+        "y": 7.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "outhouse_complex_fence_side",
+      "pos": {
+        "x": 15,
+        "y": 2.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "outhouse_complex_fence_side",
+      "pos": {
+        "x": 15,
+        "y": -2.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "outhouse_complex_fence_side",
+      "pos": {
+        "x": 15,
+        "y": -7.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "outhouse_complex_fence_side",
+      "pos": {
+        "x": 15,
+        "y": -12.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "crate_23di",
+      "pos": {
+        "x": 0,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "tree_01di",
+      "pos": {
+        "x": -18.8,
+        "y": -18.8
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "tree_01di",
+      "pos": {
+        "x": -23.8,
+        "y": -13
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "tree_01di",
+      "pos": {
+        "x": -26.4,
+        "y": -20.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "tree_01di",
+      "pos": {
+        "x": -16,
+        "y": 20
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "tree_01di",
+      "pos": {
+        "x": 20,
+        "y": 1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "screen_01",
+      "pos": {
+        "x": 13.5,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "barrel_01",
+      "pos": {
+        "x": 12,
+        "y": 13
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "barrel_01",
+      "pos": {
+        "x": -12.5,
+        "y": -13
+      },
+      "scale": 1,
+      "ori": 0
+    }
+  ]
+}
