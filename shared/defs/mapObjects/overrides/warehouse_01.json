@@ -1,0 +1,363 @@
+{
+  "type": "building",
+  "map": {
+    "display": true,
+    "shapes": [
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": 24,
+            "y": -12.25
+          },
+          "max": {
+            "x": 30,
+            "y": 12.25
+          }
+        },
+        "color": 10066329
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -30,
+            "y": -12.25
+          },
+          "max": {
+            "x": -24,
+            "y": 12.25
+          }
+        },
+        "color": 10066329
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -24.5,
+            "y": -12.25
+          },
+          "max": {
+            "x": 24.5,
+            "y": 12.25
+          }
+        },
+        "color": 5915450
+      }
+    ]
+  },
+  "zIdx": 1,
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "mapObstacleBounds": [
+    {
+      "type": 1,
+      "min": {
+        "x": -35,
+        "y": -16
+      },
+      "max": {
+        "x": 35,
+        "y": 16
+      }
+    }
+  ],
+  "floor": {
+    "surfaces": [
+      {
+        "type": "warehouse",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -32,
+              "y": -12.5
+            },
+            "max": {
+              "x": 32,
+              "y": 12.5
+            }
+          }
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-building-warehouse-floor-01.img",
+        "pos": {
+          "x": -15.615,
+          "y": 0
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      },
+      {
+        "sprite": "map-building-warehouse-floor-01.img",
+        "pos": {
+          "x": 15.615,
+          "y": 0
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215,
+        "rot": 2
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": -24.5,
+            "y": -12.25
+          },
+          "max": {
+            "x": 24.5,
+            "y": 12.25
+          }
+        },
+        "zoomOut": {
+          "type": 1,
+          "min": {
+            "x": -32,
+            "y": -12.5
+          },
+          "max": {
+            "x": 32,
+            "y": 12.5
+          }
+        }
+      }
+    ],
+    "vision": {
+      "dist": 8,
+      "width": 5
+    },
+    "imgs": [
+      {
+        "sprite": "map-building-warehouse-ceiling-01.img",
+        "scale": 1,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "mapObjects": [
+    {
+      "type": "warehouse_wall_side",
+      "pos": {
+        "x": 0,
+        "y": 11.9
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "warehouse_wall_edge",
+      "pos": {
+        "x": -24.4,
+        "y": 8.2
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "warehouse_wall_edge",
+      "pos": {
+        "x": 24.4,
+        "y": 8.2
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "warehouse_wall_side",
+      "pos": {
+        "x": 0,
+        "y": -11.9
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "warehouse_wall_edge",
+      "pos": {
+        "x": -24.4,
+        "y": -8.2
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "warehouse_wall_edge",
+      "pos": {
+        "x": 24.4,
+        "y": -8.2
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": -21.25,
+        "y": 8.75
+      },
+      "scale": 1,
+      "ori": 0,
+      "inheritOri": false,
+      "ignoreMapSpawnReplacement": true
+    },
+    {
+      "type": "crate_04",
+      "pos": {
+        "x": -16.25,
+        "y": 8.75
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": -21,
+        "y": -8.5
+      },
+      "scale": 1,
+      "ori": 0,
+      "inheritOri": false,
+      "ignoreMapSpawnReplacement": true
+    },
+    {
+      "type": "barrel_01",
+      "pos": {
+        "x": -16.5,
+        "y": -8.75
+      },
+      "scale": 0.9,
+      "ori": 0
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": 21.25,
+        "y": 8.75
+      },
+      "scale": 1,
+      "ori": 0,
+      "inheritOri": false,
+      "ignoreMapSpawnReplacement": true
+    },
+    {
+      "type": "barrel_01",
+      "pos": {
+        "x": 16.5,
+        "y": 8.75
+      },
+      "scale": 0.9,
+      "ori": 0
+    },
+    {
+      "type": "crate_04",
+      "pos": {
+        "x": 16.25,
+        "y": -8.75
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": 21.25,
+        "y": -8.75
+      },
+      "scale": 1,
+      "ori": 0,
+      "inheritOri": false,
+      "ignoreMapSpawnReplacement": true
+    },
+    {
+      "type": {
+        "crate_02": 1,
+        "crate_01": 3
+      },
+      "pos": {
+        "x": 0,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0,
+      "inheritOri": false,
+      "ignoreMapSpawnReplacement": true
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": 5,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0,
+      "inheritOri": false,
+      "ignoreMapSpawnReplacement": true
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": -5,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0,
+      "inheritOri": false,
+      "ignoreMapSpawnReplacement": true
+    },
+    {
+      "type": "crate_04",
+      "pos": {
+        "x": 0,
+        "y": 5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "crate_04",
+      "pos": {
+        "x": 0,
+        "y": -5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "",
+      "pos": {
+        "x": -9,
+        "y": 6
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "",
+      "pos": {
+        "x": 9,
+        "y": -6
+      },
+      "scale": 1,
+      "ori": 0
+    }
+  ],
+  "topLeftObs": "crate_01",
+  "topRightObs": "crate_01",
+  "botRightObs": "crate_01",
+  "ignoreMapSpawnReplacement": true
+}

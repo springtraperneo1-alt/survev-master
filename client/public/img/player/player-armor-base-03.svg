@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="256"
+   height="256"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="player-armor-base-03.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <metadata
+     id="metadata10">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs8" />
+  <sodipodi:namedview
+     pagecolor="#151515"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     id="namedview6"
+     showgrid="false"
+     inkscape:zoom="3.1891892"
+     inkscape:cx="118.6822"
+     inkscape:cy="111.7839"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <g
+     id="g1"
+     transform="translate(34.000006,33.916554)">
+    <ellipse
+       cx="-99.505547"
+       cy="-88.15992"
+       transform="matrix(-0.06030825,-0.9981798,-0.99817455,0.06039516,0,0)"
+       stroke-miterlimit="10"
+       rx="66.518181"
+       ry="66.471352"
+       id="ellipse2"
+       style="fill:none;stroke:#ffffff;stroke-width:11.0164;stroke-miterlimit:10" />
+    <path
+       id="ellipse1"
+       style="fill:none;stroke:#ffffff;stroke-width:11.0164;stroke-miterlimit:10"
+       d="M 94.230458,17.035156 A 77.106172,77.160322 0.06427577 0 1 146.4746,37.691406 66.471173,66.518359 0.06393209 0 0 137.59179,44.082032 66.471173,66.518359 0.06393209 0 0 94.230457,27.65039 Z M 136.78319,144.68554 a 66.471173,66.518359 0.06393209 0 0 8.83789,6.51758 77.106172,77.160322 0.06427577 0 1 -46.966795,19.81641 77.106172,77.160322 0.06427577 0 1 -4.423826,0.12891 v -10.64258 a 66.471173,66.518359 0.06393209 0 0 3.781249,-0.10937 66.471173,66.518359 0.06393209 0 0 38.771482,-15.71095 z" />
+    <path
+       id="path3"
+       style="fill:none;stroke:#ffffff;stroke-width:11.0163;stroke-miterlimit:10"
+       d="m 133.39843,18.800781 a 87.816656,88.4696 89.993878 0 1 19.36718,15.572266 66.471174,66.518359 0.06394 0 0 -10.92578,6.226562 75.70497,76.267282 89.993838 0 0 -17.36133,-12.878906 z m 7.875,129.488279 a 66.471174,66.518359 0.06394 0 0 10.63086,6.34766 87.816656,88.4696 89.993878 0 1 -18.41797,14.65039 l -8.81055,-8.81055 a 75.70497,76.267282 89.993838 0 0 16.59766,-12.1875 z" />
+  </g>
+  <path
+     id="path5"
+     style="fill:#ffffff;stroke-width:6;stroke-linecap:square"
+     d="M 128,50.396552 A 77.601034,77.601034 0 0 0 87.841062,61.738748 l 11.826679,11.82668 A 61.406037,61.406037 0 0 1 128,66.593527 61.406037,61.406037 0 0 1 156.34553,73.552154 L 168.23858,61.659108 A 77.601034,77.601034 0 0 0 128,50.396552 Z M 194.34091,87.76143 182.44786,99.654476 A 61.406037,61.406037 0 0 1 189.40649,128 a 61.406037,61.406037 0 0 1 -6.95863,28.34553 l 11.89305,11.89305 A 77.601034,77.601034 0 0 0 205.60345,128 77.601034,77.601034 0 0 0 194.34091,87.76143 Z M 61.738748,87.841062 A 77.601034,77.601034 0 0 0 50.396552,128 77.601034,77.601034 0 0 0 61.738748,168.15895 l 11.82668,-11.82668 A 61.406037,61.406037 0 0 1 66.593527,128 61.406037,61.406037 0 0 1 73.565428,99.667741 Z M 99.667741,182.43458 87.841062,194.26126 A 77.601034,77.601034 0 0 0 128,205.60345 77.601034,77.601034 0 0 0 168.23858,194.34091 L 156.34553,182.44786 A 61.406037,61.406037 0 0 1 128,189.40649 61.406037,61.406037 0 0 1 99.667741,182.43458 Z" />
+  <g
+     id="g7"
+     transform="translate(4.4071078,1.01554)">
+    <path
+       style="fill:#ffffff;stroke-width:6;stroke-linecap:square"
+       d="m 120.89237,196.1001 v 39.45647 l 34.89393,-7.3087 12.19046,-35.56366 z"
+       id="path6" />
+    <path
+       style="fill:#ffffff;stroke-width:6;stroke-linecap:square"
+       d="M 120.89237,57.86882 V 18.41235 l 34.89393,7.3087 12.19046,35.56366 z"
+       id="path7" />
+  </g>
+</svg>

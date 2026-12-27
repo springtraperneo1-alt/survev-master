@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="loot-perk-trigger-happy.svg"
+   width="128"
+   height="128"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#3b3b3b"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.5097656"
+     inkscape:cx="256"
+     inkscape:cy="256"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <path
+     d="M 0,0 V 512 Z"
+     fill="#000000"
+     fill-opacity="1"
+     id="path1"
+     sodipodi:nodetypes="ccc" />
+  <g
+     class=""
+     id="g2">
+    <path
+       d="m 28.47,52.22 26.655,106.25 72.25,161.436 -42.97,-44.75 20.97,83.47 c 12.218,-17.024 32.14,-27.943 54.063,-28.063 a 66.885,66.885 0 0 1 19.25,2.718 z m 81.624,2.31 241.562,126.407 a 66.669,66.669 0 0 1 -4.47,-16.468 68.08,68.08 0 0 1 -0.498,-5.064 L 238.594,91.655 362,112.78 a 67.686,67.686 0 0 1 10.094,-9.905 l -262,-48.344 z M 85.97,81.313 269.25,292.72 196.687,235.03 314.562,396.375 c 3.147,-18.118 11.676,-34.284 23.813,-46.906 l -79.688,-99.064 107.844,79.22 a 89.398,89.398 0 0 1 24.876,-7.126 L 85.97,81.312 Z m 328.405,25.813 a 48.7,48.7 0 0 0 -7.406,0.438 c -26.52,3.63 -44.883,27.856 -41.25,54.374 a 48.084,48.084 0 0 0 54.342,41.25 c 26.52,-3.63 44.913,-27.825 41.282,-54.343 -3.178,-23.204 -22.113,-40.177 -44.563,-41.625 -0.8,-0.053 -1.594,-0.082 -2.405,-0.095 z M 403.5,340.405 a 71.583,71.583 0 0 0 -3.656,0.064 c -36.268,1.72 -65.87,30.53 -67.844,67.592 -2.107,39.534 28.06,73.08 67.594,75.188 39.533,2.107 73.05,-28.062 75.156,-67.594 2.107,-39.534 -28.03,-73.05 -67.563,-75.156 a 75.93,75.93 0 0 0 -3.687,-0.094 z m -244,8.845 c -24.54,0.1 -45.306,18.648 -47.72,43.625 a 48.136,48.136 0 0 0 43.407,52.688 48.135,48.135 0 0 0 52.688,-43.407 48.133,48.133 0 0 0 -43.406,-52.687 49.28,49.28 0 0 0 -4.97,-0.22 z"
+       fill="#ffffff"
+       fill-opacity="1"
+       id="path2" />
+  </g>
+</svg>

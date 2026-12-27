@@ -1,0 +1,255 @@
+{
+  "type": "building",
+  "map": {
+    "display": false,
+    "color": 6429724,
+    "scale": 1
+  },
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "mapObstacleBounds": [
+    {
+      "type": 1,
+      "min": {
+        "x": -51.5,
+        "y": -51.5
+      },
+      "max": {
+        "x": -43.5,
+        "y": 50
+      }
+    },
+    {
+      "type": 1,
+      "min": {
+        "x": -51.5,
+        "y": 46.5
+      },
+      "max": {
+        "x": 51,
+        "y": 51.5
+      }
+    },
+    {
+      "type": 1,
+      "min": {
+        "x": 31.5,
+        "y": 12.5
+      },
+      "max": {
+        "x": 51,
+        "y": 19
+      }
+    },
+    {
+      "type": 1,
+      "min": {
+        "x": 31.5,
+        "y": -22
+      },
+      "max": {
+        "x": 38,
+        "y": 12.5
+      }
+    },
+    {
+      "type": 1,
+      "min": {
+        "x": 4,
+        "y": -22
+      },
+      "max": {
+        "x": 31.5,
+        "y": -13.5
+      }
+    },
+    {
+      "type": 1,
+      "min": {
+        "x": 1.5,
+        "y": -51.5
+      },
+      "max": {
+        "x": 8,
+        "y": -22
+      }
+    }
+  ],
+  "zIdx": 1,
+  "floor": {
+    "surfaces": [],
+    "imgs": [
+      {
+        "sprite": "map-mountain-walkable-01.img",
+        "pos": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [],
+    "imgs": []
+  },
+  "mapObjects": [
+    {
+      "type": "bridge_rail_28",
+      "pos": {
+        "x": -45.5,
+        "y": -36.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bridge_rail_28",
+      "pos": {
+        "x": -45.5,
+        "y": -8.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bridge_rail_28",
+      "pos": {
+        "x": -45.5,
+        "y": 19.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bridge_rail_12",
+      "pos": {
+        "x": -45.5,
+        "y": 40
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": -36,
+        "y": 47
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": -16,
+        "y": 47
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": 4,
+        "y": 47
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": 24,
+        "y": 47
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": 41,
+        "y": 47
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_12",
+      "pos": {
+        "x": 44.5,
+        "y": 19.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_3",
+      "pos": {
+        "x": 36,
+        "y": 19.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_28",
+      "pos": {
+        "x": 34,
+        "y": 6
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bridge_rail_28",
+      "pos": {
+        "x": 20.5,
+        "y": -15.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": 34,
+        "y": -6
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bridge_rail_3",
+      "pos": {
+        "x": 5,
+        "y": -15.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_28",
+      "pos": {
+        "x": 3.5,
+        "y": -29
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bridge_rail_12",
+      "pos": {
+        "x": 3.5,
+        "y": -44
+      },
+      "scale": 1,
+      "ori": 0
+    }
+  ]
+}

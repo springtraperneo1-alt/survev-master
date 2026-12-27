@@ -1,0 +1,23 @@
+import { TeamMode } from "../../gameConfig";
+
+export enum MapId {
+    Main = 0,
+    Desert = 1,
+    Woods = 2,
+    Faction = 3,
+    Potato = 4,
+    Savannah = 5,
+    Halloween = 6,
+    Cobalt = 7,
+    Birthday = 8,
+    Beach = 9,
+    DreamIsland = 10,
+    DreamIslandYoyleland = 11,
+    DreamIslandRuins = 12,
+}
+
+export const TeamModeToString = {
+    [TeamMode.Solo]: "solo",
+    [TeamMode.Duo]: "duo",
+    [TeamMode.Squad]: "squad",
+};

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="212.97585"
+   height="35.25214"
+   viewBox="0 0 56.349858 9.327129"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="gun-longbow.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.9477379"
+     inkscape:cx="105.76372"
+     inkscape:cy="55.705646"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g3" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-4.7103137,-27.431301)">
+    <g
+       id="g3"
+       transform="matrix(0,-1.1576711,1.1576711,0,-69.289838,46.094098)"
+       style="stroke-width:0.863803">
+      <path
+         style="fill:#654834;fill-opacity:1;stroke:#000000;stroke-width:0.950184;stroke-linecap:square;stroke-opacity:1"
+         d="M 13.416146,85.270571 H 12.128629 L 11.507071,84.63086 C 15.596898,77.323001 11.732821,70.6163 8.4880644,64.205846 12.556088,69.653025 18.949561,74.624244 13.638132,84.539472 Z"
+         id="path1"
+         sodipodi:nodetypes="cccccc" />
+      <path
+         style="fill:#654834;fill-opacity:1;stroke:#000000;stroke-width:0.950184;stroke-linecap:square;stroke-opacity:1"
+         d="m 13.416146,91.247751 h -1.287517 l -0.621558,0.639712 c 4.089827,7.307854 0.22575,14.014557 -3.0190066,20.425017 4.0680236,-5.44718 10.4614966,-10.4184 5.1500676,-20.33363 z"
+         id="path2"
+         sodipodi:nodetypes="cccccc" />
+      <rect
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.950184;stroke-linecap:square"
+         id="rect2"
+         width="2.0123594"
+         height="5.5572338"
+         x="11.799542"
+         y="85.465271" />
+      <rect
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.950184;stroke-linecap:square"
+         id="rect3"
+         width="0.93674594"
+         height="47.320347"
+         x="8.2206831"
+         y="64.399017" />
+    </g>
+  </g>
+</svg>
