@@ -3050,11 +3050,15 @@ export const BaseDefs: Record<string, GunDef> = {
         },
         speed: { equip: -1, attack: -2 },
         worldImg: {
-            sprite: "gun-m1100-01.img",
+            sprite: "gun-aras12-top.img",
             scale: { x: 0.5, y: 0.5 },
             tint: 0xffffff,
             leftHandOffset: { x: 7, y: 0 },
             recoil: 1.33,
+            magImg: {
+                sprite: "gun-m249-bot-01.img",
+                pos: { x: 0, y: -15.5 },
+            },
         },
         particle: { shellScale: 1, shellOffset: 0.45 },
         sound: {

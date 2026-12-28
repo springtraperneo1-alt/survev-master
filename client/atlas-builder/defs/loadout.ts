@@ -289,6 +289,7 @@ export const LoadoutAtlas: AtlasDef = {
         "gui/timer.svg",
         "gui/trash.svg",
         "gui/unlock.svg",
+        "guns/gun-aras12-top.svg",
         "guns/gun-an94-01.svg",
         "guns/gun-g11-01.svg",
         "guns/gun-g11-02.svg",
