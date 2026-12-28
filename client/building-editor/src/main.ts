@@ -6,11 +6,12 @@ import { ConfigManager } from "../../src/config";
 import { device } from "../../src/device";
 import { InputHandler } from "../../src/input";
 import { InputBinds } from "../../src/inputBinds";
-import { ResourceManager } from "../../src/resources";
+import { getAllAtlasDefs, ResourceManager } from "../../src/resources";
 import { Localization } from "../../src/ui/localization";
 import { EditorDisplay } from "./editorDisplay";
-import { EditorUi } from "./editorUi";
 import { loadOverrides } from "./editorSave";
+import { EditorUi } from "./editorShell";
+import { registerAtlasDefs } from "./editorSprites";
 
 // we dont really need sounds
 // and loading them slows down page loading a lot
@@ -109,6 +110,7 @@ class Application {
                 this.config,
                 "../",
             );
+            registerAtlasDefs(getAllAtlasDefs(), "../");
             this.resourceManager.loadMapAssets("main");
             this.input = new InputHandler(document.getElementById("game-touch-area")!);
             this.inputBinds = new InputBinds(this.input, this.config);
@@ -125,9 +127,12 @@ class Application {
             this.onConfigModified();
             this.config.addModifiedListener(this.onConfigModified.bind(this));
 
-            // Load any JSON overrides from disk BEFORE init() so the spawn pipeline
-            // picks them up from the first respawn
-            loadOverrides().then(() => {
+            // Phase 8: pull side-car overrides into MapObjectDefs
+            // BEFORE editorDisplay.init() so the first respawn picks
+            // up any persisted edits. Errors here are swallowed by
+            // loadOverrides itself — the editor still boots when the
+            // dev plugin isn't reachable.
+            void loadOverrides().then(() => {
                 this.editorDisplay!.init();
                 this.ui = new EditorUi(this.config, this.editorDisplay!);
             });
@@ -152,7 +157,34 @@ class Application {
         this.ambience.update(dt, this.audioManager, !this.active);
 
         if (this.editorDisplay?.initialized) {
-            this.editorDisplay.update(dt, this.input!);
+            this.editorDisplay.update(dt);
+            this.editorDisplay.hideGhostSprite();
+            // Only the active tool consumes canvas input; render editor
+            // overlays AFTER tool updates for 0-frame lag.
+            if (this.editorDisplay.activeTool === "wall") {
+                this.editorDisplay.walls?.update(this.input!);
+            } else if (this.editorDisplay.activeTool === "place") {
+                this.editorDisplay.placement?.update(this.input!);
+            } else if (this.editorDisplay.activeTool === "paint") {
+                this.editorDisplay.painter?.update(this.input!);
+            } else if (this.editorDisplay.activeTool === "sprite") {
+                this.editorDisplay.sprites?.update(this.input!);
+            } else if (this.editorDisplay.activeTool === "layers") {
+                this.editorDisplay.layers?.update(this.input!);
+            } else if (this.editorDisplay.activeTool === "mapshape") {
+                this.editorDisplay.mapShapes?.update(this.input!);
+            } else if (this.editorDisplay.activeTool === "groundpatch") {
+                this.editorDisplay.groundPatches?.update(this.input!);
+            } else if (this.editorDisplay.activeTool === "test") {
+                this.editorDisplay.test?.update(dt, this.input!);
+            } else {
+                this.editorDisplay.selection?.update(this.input!);
+                this.editorDisplay.placement?.update(this.input!);
+                this.editorDisplay.painter?.update(this.input!);
+                this.editorDisplay.mapShapes?.update(this.input!);
+                this.editorDisplay.groundPatches?.update(this.input!);
+            }
+            this.editorDisplay.renderEditorOverlay();
         }
         this.ui?.m_update(this.input!);
 
@@ -177,9 +209,9 @@ window.addEventListener("orientationchange", () => {
     App.onResize();
 });
 
-window.addEventListener("onfocus", () => {
+window.addEventListener("focus", () => {
     App.hasFocus = true;
 });
-window.addEventListener("onblur", () => {
+window.addEventListener("blur", () => {
     App.hasFocus = false;
 });

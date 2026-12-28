@@ -11,12 +11,14 @@ import type {
 import { collider } from "../../../shared/utils/collider";
 import { math } from "../../../shared/utils/math";
 import { type Vec2, v2 } from "../../../shared/utils/v2";
-import { debugLines } from "../../src/debug/debugLines";
 import { type InputHandler, Key, MouseButton } from "../../src/input";
 import type { EditorDisplay } from "./editorDisplay";
+import { editorOverlay } from "./editorOverlay";
+import { getObjectVisual } from "./editorSprites";
 import { inverseAddAdjust } from "./editorState";
 
-const SNAP_STEP = 0.5;
+/** Spacing of the visual grid lines drawn in {@link import("./editorDisplay").EditorDisplay.update}. */
+const GRID_STEP = 1;
 const PREVIEW_COLOR = 0x66ffaa;
 const OBSTACLE_MARKER_COLOR = 0xffcc66;
 const LOOT_MARKER_COLOR = 0x66ccff;
@@ -28,7 +30,7 @@ export type PlacementKind = "obstacle" | "loot" | "decal" | "building";
 
 /**
  * Entry in the placement-tool catalogs. `displayLabel` is what the
- * UI dropdown shows â€” for obstacles it's just the type, for loot
+ * UI dropdown shows — for obstacles it's just the type, for loot
  * spawners we append the tier so the user can pick `loot_tier_1
  * (tier_world)` instead of memorising slot names.
  */
@@ -47,7 +49,7 @@ function buildObstacleCatalog(): PlacementEntry[] {
     for (const [type, def] of Object.entries(MapObjectDefs)) {
         if (def.type !== "obstacle") continue;
         const obs = def as ObstacleDef;
-        // Walls have their own dedicated tool â€” exclude them here so
+        // Walls have their own dedicated tool — exclude them here so
         // the obstacle catalog stays focused on props/destructibles.
         if (obs.isWall) continue;
         out.push({ type, displayLabel: type });
@@ -106,7 +108,7 @@ function buildBuildingCatalog(): PlacementEntry[] {
     for (const [type, def] of Object.entries(MapObjectDefs)) {
         if (def.type !== "building") continue;
         // Hide the synthetic basements that Phase-5's "Wrap as
-        // structure" injects â€” they're meant to be reached through
+        // structure" injects — they're meant to be reached through
         // their wrapper structure, not nested as raw children.
         if ((def as unknown as { __editorBasementOf?: string }).__editorBasementOf) {
             continue;
@@ -130,7 +132,7 @@ export function getBuildingCatalog(): PlacementEntry[] {
 /**
  * GameObjectDef types that are valid as "specific item drops". Mirrors
  * the categories listed in {@link import("../../../shared/defs/gameObjectDefs").LootDef}
- * â€” anything the loot pipeline will actually spawn as a pickup.
+ * — anything the loot pipeline will actually spawn as a pickup.
  */
 const LOOT_ITEM_TYPES: ReadonlySet<string> = new Set([
     "ammo",
@@ -161,7 +163,7 @@ function buildLootItemCatalog(): PlacementEntry[] {
     return out;
 }
 
-/** Catalog of GameObjectDef item types pickable in Loot â†’ Specific item mode. */
+/** Catalog of GameObjectDef item types pickable in Loot → Specific item mode. */
 export function getLootItemCatalog(): PlacementEntry[] {
     if (!LOOT_ITEM_CATALOG) LOOT_ITEM_CATALOG = buildLootItemCatalog();
     return LOOT_ITEM_CATALOG;
@@ -178,7 +180,7 @@ export function getLootItemCatalog(): PlacementEntry[] {
  * spawns deterministically without needing a map lootTable entry.
  *
  * Naming: `loot_item__<itemtype>__x<count>` is deterministic so the
- * same item+count pair always reuses the same def â€” important so the
+ * same item+count pair always reuses the same def — important so the
  * Save tab doesn't grow a new override per placement.
  */
 export function ensureLootItemSpawnerDef(
@@ -235,18 +237,25 @@ export interface PlacementToolConfig {
     selectedType: string;
     /** Snap-to-grid for placements. */
     snap: boolean;
+    /**
+     * When true (and {@link snap} is on), snap to the full grid lines
+     * ({@link GRID_STEP}) instead of the finer 0.5 grid — obstacle
+     * sprites are drawn centered on their placement coordinate, so
+     * this puts the sprite's centerline exactly on the grid line.
+     */
+    halfGrid: boolean;
     /** Default ori applied to placed obstacles. Loot ignores ori. */
     ori: number;
     /**
      * When true, instead of placing a single `selectedType` we place a
      * weighted pool object as the entry's `type`. The build-time spawn
      * path (server map.ts and editor's addBuilding) calls
-     * `util.weightedRandomObject` on this dict â€” so each respawn picks
+     * `util.weightedRandomObject` on this dict — so each respawn picks
      * a different concrete type, exactly matching how the original
      * authored buildings work.
      */
     poolMode: boolean;
-    /** Active pool entries (`type â†’ weight`). Cloned per placement. */
+    /** Active pool entries (`type → weight`). Cloned per placement. */
     pool: Record<string, number>;
     /** When true, draws a marker at every catalog-kind entry. */
     showMarkers: boolean;
@@ -265,7 +274,7 @@ export interface PlacementToolConfig {
 /**
  * Phase-3 single-click placer used by both the Obstacles tab and the
  * Loot tab. The `kind` config field switches catalogs without any
- * other behavioural change â€” both append a new
+ * other behavioural change — both append a new
  * `{ type, pos, scale, ori }` entry to the active building's
  * `mapObjects` array.
  *
@@ -280,6 +289,7 @@ export class PlacementTool {
         kind: "obstacle",
         selectedType: "",
         snap: true,
+        halfGrid: false,
         ori: 0,
         poolMode: false,
         pool: {},
@@ -330,12 +340,15 @@ export class PlacementTool {
         this.notify();
     }
 
-    private snap(v: Vec2): Vec2 {
-        if (!this.config.snap) return v2.copy(v);
-        return v2.create(
-            Math.round(v.x / SNAP_STEP) * SNAP_STEP,
-            Math.round(v.y / SNAP_STEP) * SNAP_STEP,
-        );
+    private snap(v: Vec2, forceFree = false): Vec2 {
+        if (!this.config.snap || forceFree) return v2.copy(v);
+        if (this.config.halfGrid) {
+            return v2.create(
+                Math.round(v.x / GRID_STEP) * GRID_STEP,
+                Math.round(v.y / GRID_STEP) * GRID_STEP,
+            );
+        }
+        return this.display.snapPos(v);
     }
 
     /**
@@ -364,11 +377,10 @@ export class PlacementTool {
                 this.config.lootItem,
                 this.config.lootCount,
             );
-            // Mirror into state.defs so the Save tab's dirty walk
-            // (which iterates state.defs keys) actually sees this
-            // synthetic def â€” otherwise it lives only in MapObjectDefs
-            // and would silently never get persisted.
-            this.display.state.claim(synthType);
+            const synthDef = MapObjectDefs[synthType];
+            if (synthDef && !this.display.state.defs[synthType]) {
+                this.display.state.registerNewDef(synthType, synthDef);
+            }
             return synthType;
         }
         return this.config.selectedType || undefined;
@@ -377,10 +389,11 @@ export class PlacementTool {
     private commit(worldPos: Vec2): void {
         const ctx = this.display.getActiveBuildingContext();
         if (!ctx) return;
-        const def = this.display.state.claim(ctx.type);
-        if (!def || def.type !== "building") return;
         const typeField = this.resolveTypeField();
         if (typeField === undefined) return;
+        this.display.state.pushUndo(`Place ${this.config.kind}`);
+        const def = this.display.state.claim(ctx.type);
+        if (!def || def.type !== "building") return;
         const localPos = inverseAddAdjust(v2.sub(worldPos, ctx.pos), ctx.ori);
         // Loot ignores ori but storing 0 is harmless and matches the
         // shape every other authored entry uses.
@@ -422,30 +435,37 @@ export class PlacementTool {
 
     update(input: InputHandler): void {
         const isActive = this.display.activeTool === "place";
+        const panning = this.display.isPanning || input.keyDown(Key.Space);
         const overUi = this.cursorOverUi(input);
         const worldPos = this.cursorWorld(input);
+        const free = input.keyDown(Key.Shift);
 
-        if (isActive && !overUi) {
-            // Q/E nudges ori one step (matches the selection-tool feel).
-            if (input.keyPressed(Key.Q)) {
-                this.setConfig({ ori: ((this.config.ori - 1) % 4 + 4) % 4 });
-            }
-            if (input.keyPressed(Key.E)) {
-                this.setConfig({ ori: (this.config.ori + 1) % 4 });
+        const activeEl = document.activeElement;
+        const focusedInput =
+            activeEl instanceof HTMLInputElement ||
+            activeEl instanceof HTMLTextAreaElement ||
+            activeEl instanceof HTMLSelectElement;
+
+        if (isActive && !overUi && !panning) {
+            if (!focusedInput) {
+                if (input.keyPressed(Key.Q)) {
+                    this.setConfig({ ori: (((this.config.ori - 1) % 4) + 4) % 4 });
+                }
+                if (input.keyPressed(Key.E)) {
+                    this.setConfig({ ori: (this.config.ori + 1) % 4 });
+                }
             }
             if (
                 input.mousePressed(MouseButton.Left) &&
                 worldPos &&
                 this.canCommit()
             ) {
-                this.commit(this.snap(worldPos));
+                this.commit(this.snap(worldPos, free));
             }
         }
 
-        // Hover preview at the snap location, plus catalog markers
-        // when the user has them enabled.
-        if (isActive && worldPos && !overUi) {
-            this.drawHover(this.snap(worldPos));
+        if (isActive && worldPos && !overUi && !panning) {
+            this.drawHover(this.snap(worldPos, free));
         }
         if (this.config.showMarkers || isActive) {
             this.drawCatalogMarkers();
@@ -469,9 +489,20 @@ export class PlacementTool {
                   : OBSTACLE_MARKER_COLOR;
 
         if (this.config.kind === "obstacle" && !this.config.poolMode) {
-            // For obstacles we have a real collider to preview; draw
-            // it at the snap pos rotated by current ori so the user
-            // sees footprint + orientation.
+            const vis = getObjectVisual(this.config.selectedType);
+            if (vis) {
+                this.display.showGhostSprite({
+                    sprite: vis.sprite,
+                    worldPos,
+                    ori: this.config.ori,
+                    imgRot: vis.rot,
+                    scale: vis.scale,
+                    tint: vis.tint,
+                    alpha: 0.6,
+                    mirrorX: vis.mirrorX,
+                    mirrorY: vis.mirrorY,
+                });
+            }
             const def = MapObjectDefs[this.config.selectedType] as
                 | ObstacleDef
                 | undefined;
@@ -481,14 +512,42 @@ export class PlacementTool {
             }
         }
         if (this.config.kind === "decal" && !this.config.poolMode) {
-            // Decals also have a collider â€” reuse the obstacle preview
-            // path so footprint + ori render correctly.
+            const vis = getObjectVisual(this.config.selectedType);
+            if (vis) {
+                this.display.showGhostSprite({
+                    sprite: vis.sprite,
+                    worldPos,
+                    ori: this.config.ori,
+                    imgRot: vis.rot,
+                    scale: vis.scale,
+                    tint: vis.tint,
+                    alpha: 0.65,
+                });
+            }
             const def = MapObjectDefs[this.config.selectedType] as
                 | DecalDef
                 | undefined;
             if (def?.type === "decal" && def.collision) {
                 this.drawColliderPreview(def.collision, worldPos, this.config.ori, PREVIEW_COLOR);
                 return;
+            }
+        }
+        if (
+            this.config.kind === "loot" &&
+            this.config.lootMode === "item" &&
+            !this.config.poolMode &&
+            this.config.lootItem
+        ) {
+            const vis = getObjectVisual(this.config.lootItem);
+            if (vis) {
+                this.display.showGhostSprite({
+                    sprite: vis.sprite,
+                    worldPos,
+                    ori: 0,
+                    scale: vis.scale,
+                    tint: vis.tint,
+                    alpha: 0.75,
+                });
             }
         }
         if (this.config.kind === "building" && !this.config.poolMode) {
@@ -527,35 +586,33 @@ export class PlacementTool {
             const swap = ori % 2 === 1;
             const wx = swap ? yExt : xExt;
             const wy = swap ? xExt : yExt;
-            debugLines.addAabb(
+            editorOverlay.addAabb(
                 v2.create(worldPos.x - wx, worldPos.y - wy),
                 v2.create(worldPos.x + wx, worldPos.y + wy),
                 color,
-                0,
+                0.15,
+                2,
             );
         } else if (c.type === collider.Type.Circle) {
-            debugLines.addCircle(worldPos, c.rad, color, 0);
+            editorOverlay.addCircle(worldPos, c.rad, color, 0.15, 2);
         }
     }
 
-    /**
-     * Diamond/cross marker â€” small enough not to obstruct, distinct
-     * enough to spot. Used for loot spawners (which have no native
-     * visualization) and for the placement preview.
-     */
     private drawMarker(pos: Vec2, color: number, size: number): void {
         const s = size;
-        debugLines.addLine(
+        editorOverlay.addLine(
             v2.create(pos.x - s, pos.y),
             v2.create(pos.x + s, pos.y),
             color,
+            1.5,
         );
-        debugLines.addLine(
+        editorOverlay.addLine(
             v2.create(pos.x, pos.y - s),
             v2.create(pos.x, pos.y + s),
             color,
+            1.5,
         );
-        debugLines.addCircle(pos, s * 0.7, color, 0);
+        editorOverlay.addCircle(pos, s * 0.7, color, 0.15, 1.5);
     }
 
     /**
@@ -600,7 +657,7 @@ export class PlacementTool {
                 this.drawMarker(worldChildPos, LOOT_MARKER_COLOR, 0.4);
             } else if (this.config.kind === "decal" && childDef.type === "decal") {
                 // Decals render visually but they're often subtle
-                // (blood splats, footprints) â€” a small marker helps
+                // (blood splats, footprints) — a small marker helps
                 // locate them without occluding the sprite.
                 this.drawMarker(worldChildPos, DECAL_MARKER_COLOR, 0.35);
             } else if (
@@ -610,7 +667,7 @@ export class PlacementTool {
                 this.drawMarker(worldChildPos, BUILDING_MARKER_COLOR, 0.6);
             }
             // Obstacles already render visually so we skip them in
-            // marker mode â€” the goal of obstacle markers would be
+            // marker mode — the goal of obstacle markers would be
             // redundant noise on top of the sprite/collider.
         }
     }
@@ -626,7 +683,6 @@ export class PlacementTool {
         if (!m) return false;
         const el = document.elementFromPoint(m.x, m.y);
         if (!el) return false;
-        if (el.id === "cvs") return false;
-        return !!el.closest("#editor-ui");
+        return el.id !== "cvs";
     }
 }

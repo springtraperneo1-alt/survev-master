@@ -14,6 +14,10 @@ const spritesheetDefs = {
     high: highResAtlasDefs as AtlasDef,
 };
 
+export function getAllAtlasDefs(): AtlasDef {
+    return spritesheetDefs.low;
+}
+
 function loadTexture(renderer: PIXI.IRenderer, url: string) {
     const tex = PIXI.Texture.from(url);
     const baseTex = tex.baseTexture;

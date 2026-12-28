@@ -8,6 +8,15 @@
  * scan that directory and overwrite the matching entries in
  * {@link MapObjectDefs} so spawned maps reflect the user's edits.
  *
+ * IMPORTANT: `shared/net/net.ts` snapshots `Object.keys(MapObjectDefs)`
+ * into a fixed wire-protocol type map the moment it's first imported,
+ * so overrides MUST be applied before anything imports net.ts (directly
+ * or transitively via Game/GameMap/etc). To guarantee that ordering no
+ * matter where callers place their explicit `applyMapObjectOverrides()`
+ * call, this module also runs it once as an import-time side effect at
+ * the bottom of this file — so simply importing this module first (as
+ * gameProcess.ts / gameServer.ts already do) is enough.
+ *
  * NOTE: this module uses Node `fs` synchronously and must only ever
  * be imported from server code paths. Do NOT import it from anything
  * that runs in the browser.
@@ -43,9 +52,17 @@ export function applyMapObjectOverrides(force = false): number {
     let entries: string[];
     try {
         if (!statSync(OVERRIDES_DIR).isDirectory()) return 0;
-        entries = readdirSync(OVERRIDES_DIR);
+        // Sorted: readdirSync's order isn't guaranteed across platforms,
+        // and a new (not-previously-existing) type key's insertion order
+        // into MapObjectDefs determines its wire-protocol id (see net.ts).
+        // The production client bundles overrides via a separate,
+        // independently-sorted static import (client/src/editorOverrides.ts).
+        // The in-tab sim does the same for its own copy
+        // (client/src/localHost/bakedMapObjectOverrides.ts). All three MUST
+        // apply overrides in the same deterministic order or ids desync.
+        entries = readdirSync(OVERRIDES_DIR).sort();
     } catch {
-        // ENOENT â€” no overrides directory, nothing to do.
+        // ENOENT — no overrides directory, nothing to do.
         return 0;
     }
 
@@ -70,3 +87,8 @@ export function applyMapObjectOverrides(force = false): number {
     }
     return LAST_COUNT;
 }
+
+// Import-time side effect — see the IMPORTANT note above. Subsequent
+// explicit calls (gameProcess.ts / gameServer.ts) are no-ops via the
+// APPLIED guard.
+applyMapObjectOverrides();

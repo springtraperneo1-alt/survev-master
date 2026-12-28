@@ -228,8 +228,10 @@ export class Obstacle implements AbstractObject {
                 // and the id keeps it consistent so the obstacle doesn't rotate every time its re-added
                 // to your screen
                 this.imgRot = math.deg2rad(this.__id % 360);
-            } else {
-                this.imgRot = 0;
+                } else if (def.img.rot) {
+                    this.imgRot = math.oriToRad(def.img.rot);
+                } else {
+                    this.imgRot = 0;
             }
         }
         if (this.isDoor && fullUpdate) {

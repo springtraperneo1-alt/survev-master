@@ -11,12 +11,12 @@ import type { Plugin } from "vite";
  *   shared/defs/mapObjects/overrides/<type>.json
  *
  * Routes (all under /api/editor_overrides):
- *   GET  /api/editor_overrides          â†’ { overrides: { [type]: def } }
- *   PUT  /api/editor_overrides/<type>   â† raw JSON body (the def)
- *   DELETE /api/editor_overrides/<type> â†’ removes the file
+ *   GET  /api/editor_overrides          → { overrides: { [type]: def } }
+ *   PUT  /api/editor_overrides/<type>   ← raw JSON body (the def)
+ *   DELETE /api/editor_overrides/<type> → removes the file
  *
  * The folder is created lazily on the first PUT. Type names must
- * match `[A-Za-z0-9_]+` (matches the in-game convention) â€” we reject
+ * match `[A-Za-z0-9_]+` (matches the in-game convention) — we reject
  * everything else to avoid path traversal.
  */
 export function editorOverridesPlugin(): Plugin {

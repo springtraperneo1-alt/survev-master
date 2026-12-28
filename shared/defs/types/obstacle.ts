@@ -32,6 +32,7 @@ export interface ObstacleDef {
         alpha?: number;
         tint?: number;
         zIdx?: number;
+        rot?: number;
         residue?: string;
         mirrorY?: boolean;
         mirrorX?: boolean;

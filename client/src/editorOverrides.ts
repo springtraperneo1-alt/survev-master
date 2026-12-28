@@ -2,19 +2,53 @@ import { MapObjectDefs } from "../../shared/defs/mapObjectDefs";
 import type { MapObjectDef } from "../../shared/defs/mapObjectsTyping";
 
 /**
- * Dev-only client-side loader for building-editor side-car overrides.
+ * Client-side loader for building-editor side-car overrides.
  *
- * The dev Vite plugin {@link import("../vite-plugins/editorOverridesPlugin")}
- * exposes the side-car JSON under `/api/editor_overrides`. We fetch
- * once at boot and overwrite the matching entries in
- * {@link MapObjectDefs}, so the regular game client renders the same
- * geometry the server is now spawning (the server applies the same
- * overrides via `shared/defs/mapObjects/overridesLoader.ts`).
+ * The building editor persists authored defs as JSON files under
+ * `shared/defs/mapObjects/overrides/<type>.json`. The server applies
+ * these at runtime via `shared/defs/mapObjects/overridesLoader.ts`.
  *
- * In production builds the endpoint doesn't exist, the fetch fails,
- * and this is a no-op.
+ * The game client must apply the EXACT same set, in the EXACT same
+ * order, or a type key that's new (not already in the base
+ * MapObjectDefs, e.g. an editor-created custom wall) gets assigned a
+ * different wire-protocol id on each side (see net.ts) — the client
+ * then throws "Invalid id given to idToType" the moment the server
+ * sends one. So this can't be a dev-only fetch: it's baked into the
+ * bundle at build time via Vite's `import.meta.glob`, which works
+ * identically in dev AND production (unlike the `/api/editor_overrides`
+ * endpoint below, which only exists on the dev server).
+ */
+const BAKED_OVERRIDES = import.meta.glob<{ default: MapObjectDef }>(
+    "../../shared/defs/mapObjects/overrides/*.json",
+    { eager: true },
+);
+
+function applyBakedOverrides(): number {
+    const defs = MapObjectDefs as Record<string, MapObjectDef>;
+    let n = 0;
+    // Sorted to match overridesLoader.ts's server-side `readdirSync().sort()` —
+    // insertion order must match exactly for new type keys' ids to agree.
+    for (const path of Object.keys(BAKED_OVERRIDES).sort()) {
+        const type = path.match(/([^/]+)\.json$/)?.[1];
+        if (!type) continue;
+        defs[type] = BAKED_OVERRIDES[path].default;
+        n++;
+    }
+    return n;
+}
+
+applyBakedOverrides();
+
+/**
+ * Dev-only: re-fetches the live sidecar folder so in-editor saves are
+ * reflected without a full page reload. In production the endpoint
+ * doesn't exist, the fetch fails, and this is a no-op — the baked-in
+ * overrides applied above at module load already cover production.
  */
 export async function loadMapObjectOverrides(): Promise<number> {
+    // No endpoint exists outside the dev server, so skip the request there
+    // instead of logging a 404 in every player's console.
+    if (!import.meta.env.DEV) return 0;
     try {
         const res = await fetch("/api/editor_overrides", { method: "GET" });
         if (!res.ok) return 0;
@@ -33,4 +67,3 @@ export async function loadMapObjectOverrides(): Promise<number> {
         return 0;
     }
 }
-

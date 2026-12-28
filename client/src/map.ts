@@ -465,6 +465,8 @@ export class Map {
             scale?: number;
             color: number;
             collider: Circle;
+            sides?: number; 
+            rot?: number;
         }> = [];
         if ((def as BuildingDef).map?.shapes !== undefined) {
             // @ts-expect-error stfu
@@ -570,11 +572,29 @@ export class Map {
                     gfx.beginFill(shape.color, 1);
                     switch (col.type) {
                         case collider.Type.Circle:
-                            gfx.drawCircle(
-                                col.pos.x,
-                                this.height - col.pos.y,
-                                col.rad * scale,
-                            );
+                            if (shape.sides && shape.sides >= 3) {
+                                const shapeRot =
+                                    (shape.rot ?? Math.PI / shape.sides) +
+                                    math.oriToRad(obj.ori);
+                                const pts = collider.regularPolygonPoints(
+                                    col.pos,
+                                    col.rad * scale,
+                                    shape.sides,
+                                    shapeRot,
+                                );
+                                const flat: number[] = [];
+                                for (let k = 0; k < pts.length; k++) {
+                                    flat.push(pts[k].x, this.height - pts[k].y);
+                                }
+                                gfx.drawPolygon(flat);
+                            } else {
+                                gfx.drawCircle(
+                                    col.pos.x,
+                                    this.height - col.pos.y,
+                                    col.rad * scale,
+                                );
+                            }
+                            gfx.endFill();
                             break;
                         case collider.Type.Aabb: {
                             let A = v2.mul(v2.sub(col.max, col.min), 0.5);

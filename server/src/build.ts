@@ -40,3 +40,9 @@ if (fs.existsSync(pluginDir)) {
         entryPoints: pluginPaths,
     });
 }
+
+const overridesSrc = "../shared/defs/mapObjects/overrides";
+const overridesDst = "./dist/overrides";
+if (fs.existsSync(overridesSrc)) {
+    fs.cpSync(overridesSrc, overridesDst, { recursive: true });
+}

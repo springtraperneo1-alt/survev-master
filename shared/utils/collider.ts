@@ -129,4 +129,23 @@ export const collider = {
         }
         return collider.intersectCircle(colA, colB.pos, colB.rad);
     },
+
+    regularPolygonPoints(
+        center: Vec2,
+        rad: number,
+        sides: number,
+        rot = Math.PI / sides,
+    ): Vec2[] {
+        const pts: Vec2[] = [];
+        for (let i = 0; i < sides; i++) {
+            const angle = rot + (i / sides) * Math.PI * 2;
+            pts.push(
+                v2.create(
+                    center.x + Math.cos(angle) * rad,
+                    center.y + Math.sin(angle) * rad,
+                ),
+            );
+        }
+        return pts;
+    },
 };

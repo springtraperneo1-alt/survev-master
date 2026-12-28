@@ -11,7 +11,10 @@ export interface BuildingDef {
         shapes?: Array<{
             collider: Collider;
             color: number;
+            sides?: number;
+            rot?: number;
         }>;
+        hideChildIcons?: boolean;
         displayType?: string;
     };
     terrain: TerrainSpawnDef;

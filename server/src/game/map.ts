@@ -2026,6 +2026,8 @@ export class GameMap {
             });
         }
 
+        const hideChildrenFromMap = def.map?.hideChildIcons === true;
+
         for (const mapObject of def.mapObjects ?? []) {
             let partType = mapObject.type;
 
@@ -2051,7 +2053,7 @@ export class GameMap {
                 building.__id,
                 mapObject.puzzlePiece,
                 mapObject.ignoreMapSpawnReplacement,
-                def.map?.displayType !== undefined,
+                hideChildrenFromMap,
             );
 
             if (obj) building.childObjects.push(obj);

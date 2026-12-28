@@ -62,8 +62,6 @@ export function getLoadedOverrides(): Record<string, MapObjectDef> {
 /**
  * Persist a single def to disk via the dev API. Throws on network
  * failure / non-2xx so the caller can fall back to download.
- * After successful save, merges the def back into MapObjectDefs
- * so the client reflects the changes immediately.
  */
 export async function saveOverride(
     type: string,
@@ -77,11 +75,6 @@ export async function saveOverride(
     if (!res.ok) {
         throw new Error(`save failed: ${res.status} ${res.statusText}`);
     }
-    // Immediately merge the saved def back into MapObjectDefs so the
-    // client's spawning pipeline sees the updated version without
-    // requiring a reload. This ensures respawn() reflects the user's
-    // edits right away.
-    (MapObjectDefs as Record<string, MapObjectDef>)[type] = def;
 }
 
 /** Remove a side-car override file. */
@@ -101,56 +94,19 @@ export async function deleteOverride(type: string): Promise<void> {
  * because the state holds plain mergeDeep clones.
  *
  * Returns the list of types saved (empty when nothing was dirty).
- * After successful saves, the state defs are re-cloned from MapObjectDefs
- * so the respawn pipeline picks up the saved changes while maintaining
- * the clone-isolation for the dirty-checking logic.
  */
 export async function saveAllDirty(state: EditorState): Promise<string[]> {
     const dirty = collectDirty(state);
     for (const t of dirty) {
         await saveOverride(t, state.defs[t]);
-        // After each successful save, delete the old state.defs entry and
-        // re-claim it. This causes claim() to re-clone from the now-updated
-        // MapObjectDefs, ensuring:
-        // 1. The respawn pipeline sees the saved changes
-        // 2. Future edits are cloned and don't leak back into MapObjectDefs
-        delete (state as any).defs[t];
-        state.claim(t);
-    }
-    // Notify listeners so the respawn pipeline rebuilds the visualization
-    // with the newly saved defs. This is critical: without this, the defs
-    // are updated in memory but the editor's 3D scene never refreshes.
-    if (dirty.length > 0) {
-        state.notify();
+        state.markSaved(t);
     }
     return dirty;
 }
 
 /** Names of the dirty defs in the doc. */
 export function collectDirty(state: EditorState): string[] {
-    const out: string[] = [];
-    for (const type of Object.keys(state.defs)) {
-        const cur = state.defs[type];
-        const orig = MapObjectDefs[type];
-        // Treat anything not in MapObjectDefs as dirty (synthetic
-        // basements / wrapper structures from Phase 5 land here).
-        if (!orig) {
-            out.push(type);
-            continue;
-        }
-        // Synthetic defs the editor injected at runtime (e.g. the
-        // single-item loot spawners produced by Loot â†’ Specific item).
-        // They live in MapObjectDefs from the first placement on, so
-        // the JSON.stringify compare below would falsely call them
-        // clean. The marker survives the override JSON round-trip but
-        // is harmless to the server (extra fields are ignored).
-        if ((cur as { __editorSynth?: boolean }).__editorSynth) {
-            out.push(type);
-            continue;
-        }
-        if (JSON.stringify(orig) !== JSON.stringify(cur)) out.push(type);
-    }
-    return out;
+    return state.getDirtyTypes();
 }
 
 /**
@@ -158,7 +114,7 @@ export function collectDirty(state: EditorState): string[] {
  * into `shared/defs/mapObjectDefs.ts`. JSON is a near-perfect
  * superset for these defs (no functions, no dates), but we strip
  * the leading object braces' quoted keys so the result reads as
- * idiomatic TS â€” `{ type: "obstacle", ... }` rather than
+ * idiomatic TS — `{ type: "obstacle", ... }` rather than
  * `{ "type": "obstacle", ... }`.
  */
 export function exportLiteral(type: string, def: MapObjectDef): string {
