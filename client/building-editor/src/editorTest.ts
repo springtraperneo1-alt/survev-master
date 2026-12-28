@@ -39,6 +39,10 @@ export const TEST_GUN_PRESETS = [
     "spas12",
     "deagle",
     "m9",
+    "m249",
+    "pkp",
+    "m960",
+    "aras12"
 ] as const;
 
 export const TEST_MELEE_PRESETS = [
@@ -225,10 +229,10 @@ export class TestTool {
             weapsDirty: true,
             curWeapIdx: this.curSlot,
             weapons: [
-                { name: this.primaryWeapon, ammo: 99 },
-                { name: this.secondaryWeapon, ammo: 99 },
-                { name: this.meleeWeapon, ammo: 0 },
-                { name: "", ammo: 0 },
+                { type: this.primaryWeapon, ammo: 99 },
+                { type: this.secondaryWeapon, ammo: 99 },
+                { type: this.meleeWeapon, ammo: 0 },
+                { type: "", ammo: 0 },
             ],
         } as unknown as LocalDataWithDirty);
     }
@@ -368,24 +372,12 @@ export class TestTool {
                     pos,
                     PLAYER_RADIUS,
                 );
-                if (stair.goesUp) {
-                    if (layer === 1 || layer === 3) continue;
-                    if (upCol && downCol) {
-                        layer = upCol.pen > downCol.pen ? 6 : 5;
-                    } else if (downCol) {
-                        layer = 5;
-                    } else if (upCol) {
-                        layer = 6;
-                    }
-                } else {
-                    if (layer === 4 || layer === 5 || layer === 6) continue;
-                    if (upCol && downCol) {
-                        layer = downCol.pen >= upCol.pen ? 3 : 2;
-                    } else if (downCol) {
-                        layer = 3;
-                    } else if (upCol) {
-                        layer = 2;
-                    }
+                                if (upCol && downCol) {
+                    layer = downCol.pen >= upCol.pen ? 3 : 2;
+                } else if (downCol) {
+                    layer = 3;
+                } else if (upCol) {
+                    layer = 2;
                 }
                 onStair = true;
                 break;
@@ -396,8 +388,6 @@ export class TestTool {
         if (!onStair) {
             if (layer === 2) layer = 0;
             else if (layer === 3) layer = 1;
-            else if (layer === 5) layer = 0;
-            else if (layer === 6) layer = 4;
         }
         return layer;
     }
@@ -483,7 +473,6 @@ export class TestTool {
             parentBuildingId: o.parentBuildingId,
             isSkin: false,
             skinPlayerId: 0,
-            burning: false,
         };
         this.display.objectCreator.m_updateObjFull(
             ObjectType.Obstacle,
@@ -626,7 +615,6 @@ export class TestTool {
             parentBuildingId: parentId,
             isSkin: false,
             skinPlayerId: 0,
-            burning: false,
         };
         this.display.objectCreator.m_updateObjFull(
             ObjectType.Obstacle,
@@ -718,7 +706,7 @@ export class TestTool {
                 bulletType: gun.bulletType,
                 weaponType,
                 layer,
-                canReflect: !bDef.noReflect,
+                canReflect: !bDef.cannotReflect,
                 bouncesLeft: 1,
                 reflectCount: 0,
                 reflectObjId: 0,

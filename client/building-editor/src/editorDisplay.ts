@@ -37,7 +37,6 @@ export function getStructureLayerGameLayer(
     layer: StructureDef["layers"][number],
     index: number,
 ): number {
-    if (layer.aboveGround) return 4;
     const underground =
         layer.underground !== undefined ? layer.underground : index === 1;
     return underground ? 1 : 0;
@@ -65,7 +64,6 @@ import { ParticleBarn } from "../../src/objects/particles";
 import { type Player, PlayerBarn } from "../../src/objects/player";
 import { ShotBarn } from "../../src/objects/shot";
 import { SmokeBarn } from "../../src/objects/smoke";
-import type { VehicleBarn } from "../../src/objects/vehicle";
 import { Renderer } from "../../src/renderer";
 import type { ResourceManager } from "../../src/resources";
 import type { UiManager2 } from "../../src/ui/ui2";
@@ -306,9 +304,6 @@ export class EditorDisplay {
             this.renderer.layers[1],
             this.renderer.layers[2],
             this.renderer.layers[3],
-            this.renderer.layers[4],
-            this.renderer.layers[5],
-            this.renderer.layers[6],
             this.debugDisplay,
             this.ghostSprite,
             this.overlayDisplay,
@@ -503,13 +498,9 @@ export class EditorDisplay {
             role: "",
             perks: [],
             revving: false,
-            burning: false,
-            dodgeSeq: 0,
-            dodgeReady: false,
-            loadingBlaster: 0,
-            gunLoaded: false,
             pos: pos,
             dir: v2.create(0, -1),
+            startedReloading: false,
         };
 
         this.objectCreator.m_updateObjFull(
@@ -523,7 +514,6 @@ export class EditorDisplay {
             playerId: 98,
             teamId: 1,
             groupId: 0,
-            factionPatch: 0,
             name: "",
             loadout: {
                 heal: "heal_basic",
@@ -668,34 +658,19 @@ export class EditorDisplay {
             }
         }
 
-        if (def.mapGroundPatches) {
+                if (def.mapGroundPatches) {
             for (const patch of def.mapGroundPatches) {
-                const points = patch.points?.map((pt) => math.addAdjust(pos, pt, ori));
-                if (patch.bound.type === collider.Type.Circle) {
-                    const worldCenter = math.addAdjust(pos, patch.bound.pos, ori);
-                    this.mapMsg.groundPatches.push({
-                        bound: collider.createCircle(worldCenter, patch.bound.rad),
-                        ...(points ? { points } : {}),
-                        color: patch.color,
-                        roughness: patch.roughness ?? 0,
-                        offsetDist: patch.offsetDist ?? 0,
-                        order: patch.order ?? 0,
-                        useAsMapShape: patch.useAsMapShape ?? true,
-                    });
-                } else {
-                    this.mapMsg.groundPatches.push({
-                        bound: collider.createAabb(
-                            math.addAdjust(pos, patch.bound.min, ori),
-                            math.addAdjust(pos, patch.bound.max, ori),
-                        ),
-                        ...(points ? { points } : {}),
-                        color: patch.color,
-                        roughness: patch.roughness ?? 0,
-                        offsetDist: patch.offsetDist ?? 0,
-                        order: patch.order ?? 0,
-                        useAsMapShape: patch.useAsMapShape ?? true,
-                    });
-                }
+                const a = math.addAdjust(pos, patch.bound.min, ori);
+                const b = math.addAdjust(pos, patch.bound.max, ori);
+                this.mapMsg.groundPatches.push({
+                    min: v2.create(Math.min(a.x, b.x), Math.min(a.y, b.y)),
+                    max: v2.create(Math.max(a.x, b.x), Math.max(a.y, b.y)),
+                    color: patch.color,
+                    roughness: patch.roughness ?? 0,
+                    offsetDist: patch.offsetDist ?? 0,
+                    order: patch.order ?? 0,
+                    useAsMapShape: patch.useAsMapShape ?? true,
+                });
             }
         }
 
@@ -738,7 +713,6 @@ export class EditorDisplay {
             parentBuildingId: parentId,
             isSkin: false,
             skinPlayerId: 0,
-            burning: false,
         };
         const obj = this.objectCreator.m_updateObjFull(
             ObjectType.Obstacle,
@@ -1051,7 +1025,6 @@ export class EditorDisplay {
             this.renderer,
             this.particleBarn,
             this.audioManager,
-            { vehiclePool: { m_getPool: () => [] } } as unknown as VehicleBarn,
         );
         this.smokeBarn.m_update(
             dt,
@@ -1083,11 +1056,6 @@ export class EditorDisplay {
             this.renderer.layers[1].alpha = isUnderground ? 1 : 0;
             this.renderer.layers[2].visible = gameLayer === 0;
             this.renderer.layers[3].visible = gameLayer === 0;
-            this.renderer.layers[4].visible = isAboveGround;
-            this.renderer.layers[4].alpha = isAboveGround ? 1 : 0;
-            this.renderer.layers[5].visible = isAboveGround;
-            this.renderer.layers[6].visible = isAboveGround;
-            this.renderer.layers[6].alpha = isAboveGround ? 1 : 0;
         } else {
             this.map.display.ground.visible = true;
         }
@@ -1114,7 +1082,7 @@ export class EditorDisplay {
         this.map.m_render(this.camera);
 
         this.debugDisplay.clear();
-        if (debug.enabled || debug.navMesh) {
+        if (debug.enabled) {
             debugLines.m_render(this.camera, this.debugDisplay);
         }
         debugLines.flush();
