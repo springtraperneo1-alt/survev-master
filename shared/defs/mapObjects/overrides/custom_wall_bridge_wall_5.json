@@ -1,0 +1,52 @@
+{
+  "type": "obstacle",
+  "scale": {
+    "createMin": 1,
+    "createMax": 1,
+    "destroy": 1
+  },
+  "collision": {
+    "type": 1,
+    "min": {
+      "x": -2.5124689052802225,
+      "y": -0.5
+    },
+    "max": {
+      "x": 2.5124689052802225,
+      "y": 0.5
+    }
+  },
+  "height": 10,
+  "isWall": true,
+  "collidable": true,
+  "destructible": false,
+  "health": 150,
+  "hitParticle": "rockChip",
+  "explodeParticle": "rockBreak",
+  "reflectBullets": false,
+  "loot": [],
+  "map": {
+    "display": false
+  },
+  "img": {
+    "sprite": "map-wall-05-rounded.img",
+    "scale": 0.5,
+    "alpha": 1,
+    "tint": 4868682,
+    "zIdx": 10,
+    "rot": 1
+  },
+  "sound": {
+    "bullet": "concrete_hit",
+    "punch": "concrete_hit",
+    "explode": "stone_break_01",
+    "enter": "none"
+  },
+  "stonePlated": true,
+  "material": "stone",
+  "extents": {
+    "x": 0.6,
+    "y": 2
+  },
+  "__editorSynth": true
+}

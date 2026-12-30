@@ -1,0 +1,14 @@
+{
+  "type": "loot_spawner",
+  "loot": [
+    {
+      "type": "outfitImperial",
+      "count": 1
+    }
+  ],
+  "__editorSynth": true,
+  "__editorItemSpawn": {
+    "item": "outfitImperial",
+    "count": 1
+  }
+}

@@ -30,8 +30,8 @@ export function getConfig(isProduction: boolean, dir: string) {
         proxies: {},
         modes: [
             { mapName: "dreamIsland", teamMode: TeamMode.Solo, enabled: true },
-            { mapName: "desert", teamMode: TeamMode.Duo, enabled: true },
-            { mapName: "faction_potato", teamMode: TeamMode.Squad, enabled: true },
+            { mapName: "main", teamMode: TeamMode.Duo, enabled: true },
+            { mapName: "faction_cobalt", teamMode: TeamMode.Squad, enabled: true },
         ],
         clientTheme: "main",
         gameTps: 100,

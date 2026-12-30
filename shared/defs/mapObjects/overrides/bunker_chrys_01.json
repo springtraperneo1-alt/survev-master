@@ -1,0 +1,118 @@
+{
+  "type": "building",
+  "map": {
+    "display": false,
+    "shapes": [
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -3.6,
+            "y": 4.2
+          },
+          "max": {
+            "x": 3.6,
+            "y": 15.8
+          }
+        },
+        "color": 6707790
+      }
+    ]
+  },
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "zIdx": 2,
+  "floor": {
+    "surfaces": [
+      {
+        "type": "container",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": 2.1999999999999886,
+              "y": -3.9499999999999886
+            },
+            "max": {
+              "x": 5.199999999999989,
+              "y": 2.5500000000000114
+            }
+          }
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-bunker-generic-floor-03.img",
+        "pos": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": 2.1999999999999886,
+            "y": -4
+          },
+          "max": {
+            "x": 5.199999999999989,
+            "y": 2.5
+          }
+        }
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-bunker-generic-ceiling-02.img",
+        "pos": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215,
+        "rot": 0
+      }
+    ]
+  },
+  "mapObjects": [
+    {
+      "type": "metal_wall_ext_5",
+      "pos": {
+        "x": -0.01,
+        "y": -3.09
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "metal_wall_ext_7",
+      "pos": {
+        "x": -2.022,
+        "y": 0.033
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "metal_wall_ext_7",
+      "pos": {
+        "x": 1.978,
+        "y": 0.033
+      },
+      "scale": 1,
+      "ori": 0
+    }
+  ]
+}

@@ -316,10 +316,13 @@ export class Building extends BaseGameObject {
         const puzzleOrder = Puzzles[puzzleName];
 
         if (this.puzzleOrder.join("-") === puzzleOrder.join("-")) {
+            const completeTypes = Array.isArray(puzzleDef.completeUseType) // replaces whatever is there
+                ? puzzleDef.completeUseType //replaces whatever is there
+                : [puzzleDef.completeUseType]; //replaces whatever is there
             for (const obj of this.childObjects) {
                 if (
                     obj.__type === ObjectType.Obstacle &&
-                    obj.type === puzzleDef.completeUseType
+                    completeTypes.includes(obj.type)
                 ) {
                     setTimeout(() => {
                         obj.toggleDoor();

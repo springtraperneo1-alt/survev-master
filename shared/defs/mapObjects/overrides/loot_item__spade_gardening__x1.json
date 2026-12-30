@@ -1,0 +1,14 @@
+{
+  "type": "loot_spawner",
+  "loot": [
+    {
+      "type": "spade_gardening",
+      "count": 1
+    }
+  ],
+  "__editorSynth": true,
+  "__editorItemSpawn": {
+    "item": "spade_gardening",
+    "count": 1
+  }
+}

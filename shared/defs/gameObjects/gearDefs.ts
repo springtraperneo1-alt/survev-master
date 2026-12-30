@@ -1261,12 +1261,19 @@ const SkinDefs = {
     }),
     helmet03_moon: defineSkin("helmet03", {
         name: "Tsukuyomi no Kabuto",
+        perk: "sightseer",
         skinImg: {
             baseTint: 0xffffff,
             baseTintRed: 0xffffff,
             baseTintBlue: 0xffffff,
             baseSprite: "player-helmet-moon.img",
             spriteScale: 0.3,
+        },
+        lootImg: {
+            sprite: "player-helmet-moon.img",
+            border: "loot-circle-outer-01.img",
+            scale: 0.25,
+            rot: 0.5 * Math.PI,
         },
     }),
     helmet03_outlaw: defineSkin("helmet03", {

@@ -1,0 +1,44 @@
+{
+  "type": "obstacle",
+  "scale": {
+    "createMin": 1,
+    "createMax": 1,
+    "destroy": 1
+  },
+  "collision": {
+    "type": 1,
+    "min": {
+      "x": -26.314302194814125,
+      "y": -1
+    },
+    "max": {
+      "x": 26.314302194814125,
+      "y": 1
+    }
+  },
+  "height": 10,
+  "isWall": true,
+  "collidable": true,
+  "destructible": false,
+  "health": 150,
+  "hitParticle": "barrelChip",
+  "explodeParticle": "woodPlank",
+  "reflectBullets": false,
+  "loot": [],
+  "map": {
+    "display": false
+  },
+  "img": {},
+  "sound": {
+    "bullet": "concrete_hit",
+    "punch": "concrete_hit",
+    "explode": "wall_break_01",
+    "enter": "none"
+  },
+  "material": "concrete",
+  "extents": {
+    "x": 0.5,
+    "y": 0.75
+  },
+  "__editorSynth": true
+}

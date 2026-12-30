@@ -1,0 +1,556 @@
+{
+  "type": "building",
+  "map": {
+    "display": true,
+    "shapes": [
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -38.5,
+            "y": -12
+          },
+          "max": {
+            "x": 38.5,
+            "y": 12
+          }
+        },
+        "color": 2894124
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -19,
+            "y": -14.5
+          },
+          "max": {
+            "x": -13,
+            "y": -11.5
+          }
+        },
+        "color": 3618615
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": 13,
+            "y": -14.5
+          },
+          "max": {
+            "x": 19,
+            "y": -11.5
+          }
+        },
+        "color": 3618615
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -19,
+            "y": 11.5
+          },
+          "max": {
+            "x": -13,
+            "y": 14.5
+          }
+        },
+        "color": 3618615
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": 13,
+            "y": 11.5
+          },
+          "max": {
+            "x": 19,
+            "y": 14.5
+          }
+        },
+        "color": 3618615
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -17,
+            "y": -12
+          },
+          "max": {
+            "x": 17,
+            "y": 12
+          }
+        },
+        "color": 3749689
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -11.5,
+            "y": -7
+          },
+          "max": {
+            "x": 11.5,
+            "y": 7
+          }
+        },
+        "color": 5262928
+      },
+      {
+        "collider": {
+          "type": 0,
+          "pos": {
+            "x": 0,
+            "y": 0
+          },
+          "rad": 3
+        },
+        "color": 2828588
+      }
+    ]
+  },
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "zIdx": 1,
+  "floor": {
+    "surfaces": [
+      {
+        "type": "asphalt",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -38.5,
+              "y": -12
+            },
+            "max": {
+              "x": 38.5,
+              "y": 12
+            }
+          }
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-building-bridge-xlg-floor-test.img",
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": -16,
+            "y": -11
+          },
+          "max": {
+            "x": 16,
+            "y": 11
+          }
+        },
+        "zoomOut": {
+          "type": 1,
+          "min": {
+            "x": -18,
+            "y": -13
+          },
+          "max": {
+            "x": 18,
+            "y": 13
+          }
+        }
+      },
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": -18.5,
+            "y": -6
+          },
+          "max": {
+            "x": -16,
+            "y": 6
+          }
+        },
+        "zoomOut": {
+          "type": 1,
+          "min": {
+            "x": -20.5,
+            "y": -8
+          },
+          "max": {
+            "x": -14,
+            "y": 8
+          }
+        }
+      },
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": 16,
+            "y": -6
+          },
+          "max": {
+            "x": 18.5,
+            "y": 6
+          }
+        },
+        "zoomOut": {
+          "type": 1,
+          "min": {
+            "x": 14,
+            "y": -8
+          },
+          "max": {
+            "x": 20.5,
+            "y": 8
+          }
+        }
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-bunker-twins-chamber-ceiling-01.img",
+        "pos": {
+          "x": 0,
+          "y": 0
+        },
+        "rot": 0,
+        "scale": 1,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "mapObjects": [
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": -26,
+        "y": 11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": -26,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": 26,
+        "y": 11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_20",
+      "pos": {
+        "x": 26,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "glass_wall_12_2",
+      "pos": {
+        "x": 16,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_12_2",
+      "pos": {
+        "x": -16,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "concrete_wall_column_9x4",
+      "pos": {
+        "x": -16,
+        "y": -13
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "concrete_wall_column_9x4",
+      "pos": {
+        "x": -16,
+        "y": 13
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "concrete_wall_column_9x4",
+      "pos": {
+        "x": 16,
+        "y": -13
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "concrete_wall_column_9x4",
+      "pos": {
+        "x": 16,
+        "y": 13
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "concrete_wall_ext_5",
+      "pos": {
+        "x": -9,
+        "y": 11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "concrete_wall_ext_5",
+      "pos": {
+        "x": -9,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "concrete_wall_ext_5",
+      "pos": {
+        "x": 9,
+        "y": 11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "concrete_wall_ext_5",
+      "pos": {
+        "x": 9,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_3",
+      "pos": {
+        "x": -5,
+        "y": 11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_3",
+      "pos": {
+        "x": -5,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_3",
+      "pos": {
+        "x": 5,
+        "y": 11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bridge_rail_3",
+      "pos": {
+        "x": 5,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "concrete_wall_ext_7",
+      "pos": {
+        "x": 0,
+        "y": 11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "concrete_wall_ext_7",
+      "pos": {
+        "x": 0,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "loot_tier_1",
+      "pos": {
+        "x": -22.5,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "loot_tier_1",
+      "pos": {
+        "x": 22.5,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "sandbags_01",
+      "pos": {
+        "x": 10,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "class_shell_03",
+      "pos": {
+        "x": 0,
+        "y": 5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "barrel_01",
+      "pos": {
+        "x": 0,
+        "y": 0
+      },
+      "scale": 0.9,
+      "ori": 0
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": -32,
+        "y": -8
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": 32,
+        "y": -8
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "class_shell_03",
+      "pos": {
+        "x": 0,
+        "y": -5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "sandbags_01",
+      "pos": {
+        "x": -10,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": 10,
+        "y": -6.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": -10,
+        "y": 6
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_1798472236549",
+      "pos": {
+        "x": -16,
+        "y": -8.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_1798472236549",
+      "pos": {
+        "x": -16,
+        "y": 8.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_1798472236549",
+      "pos": {
+        "x": 16,
+        "y": -8.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_1798472236549",
+      "pos": {
+        "x": 16,
+        "y": 8.5
+      },
+      "scale": 1,
+      "ori": 1
+    }
+  ]
+}

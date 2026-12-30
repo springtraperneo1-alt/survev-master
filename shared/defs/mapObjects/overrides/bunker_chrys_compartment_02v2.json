@@ -1,0 +1,765 @@
+{
+  "type": "building",
+  "map": {
+    "display": false,
+    "color": 6707790,
+    "scale": 1
+  },
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "zIdx": 2,
+  "floor": {
+    "surfaces": [
+      {
+        "type": "bunker",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -18.5,
+              "y": -12.5
+            },
+            "max": {
+              "x": 18.5,
+              "y": 13
+            }
+          }
+        ]
+      },
+      {
+        "type": "metal",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -14.699999999999989,
+              "y": 13
+            },
+            "max": {
+              "x": 14.700000000000045,
+              "y": 22
+            }
+          },
+          {
+            "type": 1,
+            "min": {
+              "x": -6.5,
+              "y": 22
+            },
+            "max": {
+              "x": 6.5,
+              "y": 45
+            }
+          },
+          {
+            "type": 1,
+            "min": {
+              "x": -9.5,
+              "y": 29.30000000000001
+            },
+            "max": {
+              "x": 9.5,
+              "y": 31
+            }
+          }
+        ]
+      },
+      {
+        "type": "grass",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -14.299999999999955,
+              "y": 31
+            },
+            "max": {
+              "x": -6.5,
+              "y": 45.60000000000002
+            }
+          },
+          {
+            "type": 1,
+            "min": {
+              "x": -9.599999999999966,
+              "y": 45
+            },
+            "max": {
+              "x": 9.600000000000023,
+              "y": 52.900000000000034
+            }
+          },
+          {
+            "type": 1,
+            "min": {
+              "x": 6.5,
+              "y": 31
+            },
+            "max": {
+              "x": 14.800000000000011,
+              "y": 45.900000000000034
+            }
+          }
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-bunker-chrys-v2-compartment-floor-03.img",
+        "pos": {
+          "x": 0,
+          "y": 21
+        },
+        "rot": 0,
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": -18.19999999999999,
+            "y": -12.5
+          },
+          "max": {
+            "x": 18.200000000000045,
+            "y": 54.700000000000045
+          }
+        }
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-bunker-chrys-v2-compartment-ceiling-03.img",
+        "pos": {
+          "x": 0,
+          "y": 21
+        },
+        "rot": 0,
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "mapObjects": [
+    {
+      "type": "loot_tier_chrys_02",
+      "pos": {
+        "x": 0,
+        "y": 6.253
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "control_panel_06",
+      "pos": {
+        "x": -8.9,
+        "y": 9.8
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "control_panel_06",
+      "pos": {
+        "x": 8.9,
+        "y": 9.8
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": "glass_wall_12_2",
+      "pos": {
+        "x": -0.003,
+        "y": 16.979
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "control_panel_03",
+      "pos": {
+        "x": -3.7999999999999545,
+        "y": 14.400000000000034
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "control_panel_03",
+      "pos": {
+        "x": 3.8000000000000114,
+        "y": 14.400000000000034
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "wheel_03",
+      "pos": {
+        "x": -11.8,
+        "y": 38.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "wheel_03",
+      "pos": {
+        "x": 11.8,
+        "y": 38.7
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": "wheel_03",
+      "pos": {
+        "x": 0,
+        "y": 50.6
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "recorder_10",
+      "pos": {
+        "x": -7.7999999999999545,
+        "y": 46.60000000000002
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "recorder_06",
+      "pos": {
+        "x": 16.6,
+        "y": 11
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "deposit_box_01": 5,
+        "deposit_box_02": 1
+      },
+      "pos": {
+        "x": -18.5,
+        "y": 2
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "deposit_box_01": 5,
+        "deposit_box_02": 1
+      },
+      "pos": {
+        "x": -18.5,
+        "y": -3.25
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "control_panel_04",
+      "pos": {
+        "x": 0,
+        "y": 14.25
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": -14.8,
+        "y": -11
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": -14.8,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": 14.8,
+        "y": -11.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": 14.8,
+        "y": -11
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_2",
+      "pos": {
+        "x": -19.1,
+        "y": 13.75
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_2",
+      "pos": {
+        "x": 19.1,
+        "y": 13.85
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_column",
+      "pos": {
+        "x": -8.3,
+        "y": 15.4
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_column",
+      "pos": {
+        "x": 8.3,
+        "y": 15.4
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "deposit_box_01": 5,
+        "deposit_box_02": 1
+      },
+      "pos": {
+        "x": -18.5,
+        "y": 7.25
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "lab_door_02",
+      "pos": {
+        "x": -7.3,
+        "y": 22
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "lab_door_03",
+      "pos": {
+        "x": 7.3,
+        "y": 17.9
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "lab_door_03",
+      "pos": {
+        "x": -14.6,
+        "y": 14.1
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": "lab_door_02",
+      "pos": {
+        "x": 10.6,
+        "y": 14.1
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": -18.5,
+        "y": 13.8
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": 18.5,
+        "y": 13.8
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": -15.66,
+        "y": 18.6
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": 15.66,
+        "y": 18.6
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": -11.86,
+        "y": 23
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": 11.86,
+        "y": 23
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": -7.5,
+        "y": 25.65
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": 7.5,
+        "y": 25.65
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": -10.36,
+        "y": 28.3
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": 10.34,
+        "y": 28.3
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": -10.5,
+        "y": 28.25
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": -13.36,
+        "y": 30.9
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": 10.5,
+        "y": 28.25
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": 13.34,
+        "y": 30.9
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": 15.2,
+        "y": 39.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": -15.2,
+        "y": 39.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": -13.36,
+        "y": 46.7
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": 13.34,
+        "y": 46.7
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": -10.5,
+        "y": 49.35
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": 10.5,
+        "y": 49.35
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": -10.76,
+        "y": 49.236
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall_3",
+      "pos": {
+        "x": 10.74,
+        "y": 49.236
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "custom_wall_custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": -7.92,
+        "y": 53.85
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": 7.9,
+        "y": 53.85
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_chrys_bunker_wall",
+      "pos": {
+        "x": 0,
+        "y": 53.9
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "safe_01": 1,
+        "stone_04": 3
+      },
+      "pos": {
+        "x": 7.5,
+        "y": 46.25
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "switch_02",
+      "pos": {
+        "x": -6.5,
+        "y": 28.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "switch_02",
+      "pos": {
+        "x": -6.5,
+        "y": 27
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "switch_02",
+      "pos": {
+        "x": -6.5,
+        "y": 25.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "switch_02",
+      "pos": {
+        "x": 6.5,
+        "y": 28.5
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": "switch_02",
+      "pos": {
+        "x": 6.5,
+        "y": 27
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": "switch_02",
+      "pos": {
+        "x": 6.5,
+        "y": 25.5
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": 13,
+        "y": -8.25
+      },
+      "scale": 0.75,
+      "ori": 3
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": -13,
+        "y": -8.25
+      },
+      "scale": 0.75,
+      "ori": 3
+    },
+    {
+      "type": "chair_02",
+      "pos": {
+        "x": -9,
+        "y": -0.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "chair_02",
+      "pos": {
+        "x": 9,
+        "y": -0.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "table_office_01": 5,
+        "table_office_02": 1
+      },
+      "pos": {
+        "x": -9,
+        "y": 1.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "table_office_01": 5,
+        "table_office_02": 1
+      },
+      "pos": {
+        "x": 9,
+        "y": 1.5
+      },
+      "scale": 1,
+      "ori": 0
+    }
+  ]
+}

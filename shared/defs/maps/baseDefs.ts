@@ -429,14 +429,13 @@ export const Main: MapDef = {
         ],
         tier_safe: [
             { name: "m9", count: 1, weight: 0.01 },
-            { name: "fabricate", count: 1, weight: 1 },
-            { name: "flak_jacket", count: 1, weight: 1 },
-            { name: "explosive", count: 1, weight: 1 },
-            { name: "chest03_gladiator", count: 1, weight: 1 },
+            { name: "scavenger", count: 1, weight: 1 },
+            { name: "firepower", count: 1, weight: 1 },
+            { name: "bonushp_stims", count: 1, weight: 1 },
         ],
         tier_safe_throwables: [
             { name: "", count: 1, weight: 1 },
-            { name: "strobe", count: 1, weight: 1 },
+            { name: "mirv", count: 1, weight: 1 },
         ],
         tier_forest_helmet: [{ name: "helmet03_forest", count: 1, weight: 1 }],
         tier_outfits: [
@@ -1011,7 +1010,8 @@ export const Main: MapDef = {
                 hut_03: 1, // scout hut
                 shack_03a: 2,
                 shack_03b: { small: 2, large: 3 },
-                greenhouse_01: 1,
+                greenhouse_v2_01_editor_structure: 1,
+                //bunker_chrys_sublevel_01v2: 1,
                 cache_01: 1,
                 cache_02: 1, // mosin tree
                 cache_07: 1,

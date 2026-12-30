@@ -1,3 +1,4 @@
+import { loadMapObjectOverrides } from "./editorOverrides";
 import $ from "jquery";
 import * as PIXI from "pixi.js-legacy";
 import { GameConfig } from "../../shared/gameConfig";
@@ -34,7 +35,6 @@ import { Pass } from "./ui/pass";
 import { ProfileUi } from "./ui/profileUi";
 import { TeamMenu } from "./ui/teamMenu";
 import { loadStaticDomImages } from "./ui/ui2";
-import { loadMapObjectOverrides } from "./editorOverrides";
 
 export class Application {
     nameInput = $("#player-name-input-solo");

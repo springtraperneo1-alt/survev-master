@@ -9,9 +9,9 @@ export const DesertAtlas: AtlasDef = {
         ...BuildingSprites.bunker_chrys_aged,
         ...BuildingSprites.reserve,
 
-        "map/map-building-archway-ceiling-01.svg",
+        
         "map/map-airdrop-05.svg",
-        "map/map-archway-res-01.svg",
+        
 
         "map/map-bush-05.svg",
         "map/map-bush-07sp.svg",
@@ -49,7 +49,7 @@ export const DesertAtlas: AtlasDef = {
         "map/map-tree-06.svg",
         "map/map-tree-13.svg",
 
-        "map/map-safe-01.svg",
+        
 
         "map/map-barrel-05.svg",
 

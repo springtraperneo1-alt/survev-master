@@ -1,3 +1,4 @@
+import { applyMapObjectOverrides } from "../../shared/defs/mapObjects/overridesLoader";
 import { App, SSLApp, type WebSocket } from "uWebSockets.js";
 import { existsSync } from "node:fs";
 import fs from "node:fs/promises";
@@ -11,7 +12,6 @@ import { Config } from "./config";
 import { SingleThreadGameManager } from "./game/gameManager";
 import { GameProcessManager } from "./game/gameProcessManager";
 import { GIT_VERSION } from "./utils/gitRevision";
-import { applyMapObjectOverrides } from "../../shared/defs/mapObjects/overridesLoader";
 import { ServerLogger } from "./utils/logger";
 import {
     apiPrivateRouter,

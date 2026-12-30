@@ -15392,6 +15392,38 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
             zIdx: 60,
         },
     }),
+    table_office_01: createTable({
+        collision: collider.createAabbExtents(v2.create(0, 0), v2.create(3.8, 2.2)),
+        collidable: true,
+        health: 250,
+        scale: { createMin: 1, createMax: 1, destroy: 0.95 },
+        img: {
+            sprite: "map-office-desk-01.img",
+            residue: "map-case-hatchet-res-01.img",
+            scale: 0.5,
+            alpha: 1,
+            tint: 0xffffff,
+            zIdx: 60,
+        },
+        hitParticle: "blackChip",
+        loot: [tierLoot("tier_soviet", 2, 3)],
+    }),
+    table_office_02: createTable({
+        collision: collider.createAabbExtents(v2.create(0, 0), v2.create(3.8, 2.2)),
+        collidable: true,
+        health: 250,
+        scale: { createMin: 1, createMax: 1, destroy: 0.95 },
+        img: {
+            sprite: "map-office-desk-02.img",
+            residue: "map-case-hatchet-res-01.img",
+            scale: 0.5,
+            alpha: 1,
+            tint: 0xffffff,
+            zIdx: 60,
+        },
+        hitParticle: "blackChip",
+        loot: [tierLoot("tier_soviet", 4, 5)],
+    }),
     tire_01: (function <T extends ObstacleDef>(e: Partial<T>): T {
         const t = {
             type: "obstacle",
@@ -16587,6 +16619,7 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
             },
         ],
     }),
+    greenhouse_v2_01: createGreenhouse({}),
     bunker_chrys_01: {
         type: "building",
         map: {
@@ -16896,6 +16929,244 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
             },
         ],
     },
+    bunker_chrys_sublevel_01v2: {
+        type: "building",
+        map: { display: false, color: 0x665a4e, scale: 1 },
+        terrain: { grass: true, beach: false },
+        zIdx: 1,
+        floor: {
+            surfaces: [
+                {
+                    type: "bunker",
+                    collision: [
+                        collider.createAabbExtents(
+                            v2.create(11, -12),
+                            v2.create(14.5, 9),
+                        ),
+                    ],
+                },
+            ],
+            imgs: [
+                {
+                    sprite: "map-bunker-chrys-chamber-floor-01a.img",
+                    pos: v2.create(0, 1.85),
+                    scale: 0.5,
+                    alpha: 1,
+                    tint: 0xffffff,
+                },
+                {
+                    sprite: "map-bunker-chrys-chamber-floor-01b.img",
+                    pos: v2.create(11, -10.75),
+                    scale: 0.5,
+                    alpha: 1,
+                    tint: 0xffffff,
+                },
+            ],
+        },
+        ceiling: {
+            zoomRegions: [
+                {
+                    zoomIn: collider.createAabbExtents(
+                        v2.create(11, -12),
+                        v2.create(14.5, 9),
+                    ),
+                },
+            ],
+            imgs: [
+                {
+                    sprite: "map-bunker-chrys-chamber-ceiling-01.img",
+                    pos: v2.create(11.5, -11),
+                    scale: 1,
+                    alpha: 1,
+                    tint: 0x5e574b,
+                },
+            ],
+        },
+        puzzle: {
+            name: "bunker_chrys_01",
+            completeUseType: "lab_door_chrys",
+            completeOffDelay: 1,
+            completeUseDelay: 2,
+            errorResetDelay: 1,
+            pieceResetDelay: 10,
+            sound: {
+                fail: "door_error_01",
+                complete: "none",
+            },
+        },
+        mapObjects: [
+            {
+                type: "concrete_wall_ext_5",
+                pos: v2.create(0, 4),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_ext_thicker_26",
+                pos: v2.create(-3, -8.5),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "metal_wall_ext_thicker_9",
+                pos: v2.create(3, 0),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "metal_wall_ext_thicker_19",
+                pos: v2.create(14, -3),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_ext_thicker_25",
+                pos: v2.create(11, -20),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_ext_thicker_8",
+                pos: v2.create(25, -5.5),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "metal_wall_ext_thicker_8",
+                pos: v2.create(25, -17.5),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "locker_01",
+                pos: v2.create(4.5, -4.15),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "locker_03",
+                pos: v2.create(8, -4.15),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "barrel_01",
+                pos: v2.create(0.5, -16.5),
+                scale: 0.9,
+                ori: 0,
+            },
+            {
+                type: "crate_01",
+                pos: v2.create(12, -9.5),
+                scale: 0.8,
+                ori: 0,
+            },
+            {
+                type: "crate_01",
+                pos: v2.create(12, -13.5),
+                scale: 0.8,
+                ori: 0,
+            },
+            {
+                type: "couch_01",
+                pos: v2.create(15.5, -11.5),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "screen_01",
+                pos: v2.create(23, -11.5),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "switch_01",
+                pos: v2.create(18.5, -4.25),
+                scale: 1,
+                ori: 0,
+                puzzlePiece: "ichi",
+            },
+            {
+                type: "switch_01",
+                pos: v2.create(21.5, -4.25),
+                scale: 1,
+                ori: 0,
+                puzzlePiece: "shi",
+            },
+            {
+                type: "switch_01",
+                pos: v2.create(18.5, -18.75),
+                scale: 1,
+                ori: 2,
+                puzzlePiece: "ni",
+            },
+            {
+                type: "switch_01",
+                pos: v2.create(21.5, -18.75),
+                scale: 1,
+                ori: 2,
+                puzzlePiece: "san",
+            },
+            {
+                type: "lab_door_chrys",
+                pos: v2.create(25.5, -9.5),
+                scale: 1,
+                ori: 2,
+            },
+            {
+                type: "bunker_chrys_compartment_01",
+                pos: v2.create(39.5, -6),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "bunker_chrys_compartment_02",
+                pos: v2.create(43.5, 19),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "bunker_chrys_compartment_03",
+                pos: v2.create(43.5, 43),
+                scale: 1,
+                ori: 0,
+            },
+        ],
+    },
+    bunker_chrys_stairs_01: createBunkerStairs({
+        map: {
+            display: true,
+            shapes: [
+                {
+                    collider: collider.createAabbExtents(
+                        v2.create(0, 1),
+                        v2.create(2, 3.25),
+                    ),
+                    color: 0x9c5110,
+                },
+            ],
+        },
+        ceiling: {
+            zoomRegions: [
+                {
+                    zoomIn: collider.createAabbExtents(
+                        v2.create(0, 0.75),
+                        v2.create(2, 3.25),
+                    ),
+                },
+            ],
+            imgs: [
+                {
+                    sprite: "map-bunker-twins-ceiling-01.img",
+                    pos: v2.create(0, 0),
+                    scale: 0.5,
+                    alpha: 1,
+                    tint: 0xffffff,
+                    rot: 0,
+                },
+            ],
+        },
+    }),
     bunker_chrys_sublevel_01b: {
         type: "building",
         map: { display: false, color: 0x665a4e, scale: 1 },
@@ -17083,13 +17354,34 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
             interactionRad: 1.5,
             openSpeed: 0.23,
             openOneWay: -1,
-            openDelay: 4.1,
+            openDelay: 5.6,
             openOnce: true,
+            canUse: false,
             spriteAnchor: v2.create(0.2, 1),
             sound: {
                 open: "none",
                 close: "none",
-                change: "vault_change_01",
+                change: "vault_change_03",
+            },
+        },
+    } as unknown as Partial<ObstacleDef>),
+    vault_door_chrys_01mir: createDoor({
+        material: "metal",
+        hinge: v2.create(-1, 3.5),
+        extents: v2.create(1, 3.5),
+        img: { sprite: "map-door-02.img", mirrorX: true },
+        door: {
+            interactionRad: 1.5,
+            openSpeed: 0.23,
+            openOneWay: 1,
+            openDelay: 5.6,
+            openOnce: true,
+            canUse: false,
+            spriteAnchor: v2.create(0.2, 170 / 170),
+            sound: {
+                open: "none",
+                close: "none",
+                change: "vault_change_03",
             },
         },
     } as unknown as Partial<ObstacleDef>),
@@ -17163,6 +17455,156 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
         puzzle: {
             name: "bunker_chrys_02",
             completeUseType: "vault_door_chrys_01",
+            completeOffDelay: 1,
+            completeUseDelay: 5.5,
+            errorResetDelay: 1,
+            pieceResetDelay: 10,
+            sound: {
+                fail: "door_error_01",
+                complete: "vault_change_03",
+            },
+        },
+        mapObjects: [
+            {
+                type: "metal_wall_ext_thicker_4",
+                pos: v2.create(-11, -2),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_ext_thicker_4",
+                pos: v2.create(-11, 1),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_ext_thicker_27",
+                pos: v2.create(0.5, -9),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_ext_thicker_42",
+                pos: v2.create(15.5, 10.5),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "metal_wall_ext_thicker_34",
+                pos: v2.create(-7.5, 17),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "metal_wall_column_4x8",
+                pos: v2.create(-3.5, 14.5),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_column_4x8",
+                pos: v2.create(11.5, 14.5),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: randomObstacleType({ crate_01: 2, crate_04: 1 }),
+                pos: v2.create(1.5, 5),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: randomObstacleType({ crate_01: 2, crate_04: 1 }),
+                pos: v2.create(1.5, 0),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: randomObstacleType({ crate_01: 2, crate_04: 1 }),
+                pos: v2.create(6.5, 5),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: randomObstacleType({ crate_01: 2, crate_04: 1 }),
+                pos: v2.create(6.5, 0),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "vault_door_chrys_01",
+                pos: v2.create(0.5, 15.5),
+                scale: 1,
+                ori: 3,
+            },
+            {
+                type: "loot_tier_chrys_01",
+                pos: v2.create(12, -5.5),
+                scale: 1,
+                ori: 0,
+            },
+        ],
+    },
+    bunker_chrys_compartment_01v2: {
+        type: "building",
+        map: { display: false, color: 0x665a4e, scale: 1 },
+        terrain: { grass: true, beach: false },
+        zIdx: 2,
+        floor: {
+            surfaces: [
+                {
+                    type: "tile",
+                    collision: [
+                        collider.createAabbExtents(v2.create(0, 2), v2.create(14, 13)),
+                    ],
+                },
+            ],
+            imgs: [
+                {
+                    sprite: "map-bunker-chrys-compartment-floor-01a.img",
+                    pos: v2.create(-12.5, -4.5),
+                    scale: 0.5,
+                    alpha: 1,
+                    tint: 0xffffff,
+                },
+                {
+                    sprite: "map-bunker-chrys-compartment-floor-01b.img",
+                    pos: v2.create(3.5, 2),
+                    scale: 0.5,
+                    alpha: 1,
+                    tint: 0xffffff,
+                },
+            ],
+        },
+        ceiling: {
+            zoomRegions: [
+                {
+                    zoomIn: collider.createAabbExtents(
+                        v2.create(0, 2),
+                        v2.create(14, 13),
+                    ),
+                },
+            ],
+            imgs: [
+                {
+                    sprite: "map-bunker-chrys-compartment-ceiling-01a.img",
+                    pos: v2.create(-10.5, -2.5),
+                    scale: 1,
+                    alpha: 1,
+                    tint: 0x5e574b,
+                },
+                {
+                    sprite: "map-bunker-chrys-compartment-ceiling-01b.img",
+                    pos: v2.create(4, 3),
+                    scale: 1,
+                    alpha: 1,
+                    tint: 0x5e574b,
+                },
+            ],
+        },
+        puzzle: {
+            name: "bunker_chrys_02",
+            completeUseType: ["vault_door_chrys_01", "vault_door_chrys_01mir"],
             completeOffDelay: 1,
             completeUseDelay: 5.5,
             errorResetDelay: 1,
@@ -17446,6 +17888,120 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
         ],
     },
     bunker_chrys_compartment_02: {
+        type: "building",
+        map: { display: false, color: 0x665a4e, scale: 1 },
+        terrain: { grass: true, beach: false },
+        zIdx: 2,
+        floor: {
+            surfaces: [
+                {
+                    type: "bunker",
+                    collision: [
+                        collider.createAabbExtents(v2.create(0, 0), v2.create(10, 10)),
+                    ],
+                },
+            ],
+            imgs: [
+                {
+                    sprite: "map-bunker-chrys-compartment-floor-02a.img",
+                    pos: v2.create(0, -2.75),
+                    scale: 0.5,
+                    alpha: 1,
+                    tint: 0xffffff,
+                },
+                {
+                    sprite: "map-bunker-chrys-compartment-floor-02b.img",
+                    pos: v2.create(0, 9.75),
+                    scale: 0.5,
+                    alpha: 1,
+                    tint: 0xffffff,
+                },
+            ],
+        },
+        ceiling: {
+            zoomRegions: [
+                {
+                    zoomIn: collider.createAabbExtents(
+                        v2.create(0, 0),
+                        v2.create(10, 11),
+                    ),
+                },
+            ],
+            imgs: [
+                {
+                    sprite: "map-bunker-chrys-compartment-ceiling-02a.img",
+                    pos: v2.create(0, 8.5),
+                    scale: 1,
+                    alpha: 1,
+                    tint: 0x5e574b,
+                },
+                {
+                    sprite: "map-bunker-chrys-compartment-ceiling-02b.img",
+                    pos: v2.create(0, -2.5),
+                    scale: 1,
+                    alpha: 1,
+                    tint: 0x5e574b,
+                },
+            ],
+        },
+        mapObjects: [
+            {
+                type: "metal_wall_ext_thicker_4",
+                pos: v2.create(-8, 6),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_ext_thicker_4",
+                pos: v2.create(8, 6),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_ext_thicker_6",
+                pos: v2.create(-7.5, 10.5),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "metal_wall_ext_thicker_6",
+                pos: v2.create(7.5, 10.5),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "metal_wall_ext_thicker_4",
+                pos: v2.create(-4, 12),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "metal_wall_ext_thicker_4",
+                pos: v2.create(4, 12),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "loot_tier_chrys_02",
+                pos: v2.create(8, -6.5),
+                scale: 1,
+                ori: 0,
+            },
+            {
+                type: "glass_wall_12",
+                pos: v2.create(0, 5),
+                scale: 1,
+                ori: 1,
+            },
+            {
+                type: "control_panel_06",
+                pos: v2.create(-8.5, 1.5),
+                scale: 1,
+                ori: 1,
+            },
+        ],
+    },
+    bunker_chrys_compartment_02v2: {
         type: "building",
         map: { display: false, color: 0x665a4e, scale: 1 },
         terrain: { grass: true, beach: false },
@@ -17975,6 +18531,9 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
     },
     bunker_structure_08: createBunkerChrys({
         bunkerType: "bunker_chrys_sublevel_01",
+    }),
+    bunker_structure_08v2: createBunkerChrys({
+        bunkerType: "bunker_chrys_sublevel_01v2",
     }),
     bunker_structure_08b: createBunkerChrys({
         bunkerType: "bunker_chrys_sublevel_01b",
@@ -35847,7 +36406,7 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
                 ],
                 imgs: [
                     {
-                        sprite: "map-building-bridge-xlg-floor.img",
+                        sprite: "map-building-bridge-xlg-floor-test.img",
                         scale: 0.5,
                         alpha: 1,
                         tint: 0xffffff,

@@ -22,6 +22,9 @@ export const SharedAtlas: AtlasDef = {
         ...BuildingSprites.bunker_egg,
         ...BuildingSprites.bunker_storm,
 
+        "map/map-building-archway-ceiling-01.svg",
+        "map/map-archway-res-01.svg",
+
         // generic bunker sprites
         "map/map-bunker-generic-ceiling-01.svg",
         "map/map-bunker-generic-ceiling-02.svg",
@@ -150,6 +153,7 @@ export const SharedAtlas: AtlasDef = {
 
         "map/map-door-01.svg",
         "map/map-door-02.svg",
+        "map/map-door-02mir.svg",
         "map/map-door-03.svg",
         "map/map-door-04.svg",
         "map/map-door-05.svg",
@@ -175,6 +179,8 @@ export const SharedAtlas: AtlasDef = {
         "map/map-mountain-walkable-01.svg",
 
         "map/map-outhouse-res.svg",
+        "map/map-office-desk-01.svg",
+        "map/map-office-desk-02.svg",
         "map/map-oven-01.svg",
 
         "map/map-piano-01.svg",
@@ -203,6 +209,7 @@ export const SharedAtlas: AtlasDef = {
 
         "map/map-refrigerator-01.svg",
         "map/map-refrigerator-res.svg",
+        "map/map-safe-01.svg",
         "map/map-saloon-bar-01.svg",
         "map/map-saloon-bar-02.svg",
         "map/map-sandbags-01.svg",

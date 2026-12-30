@@ -1,0 +1,37 @@
+{
+  "type": "building",
+  "map": {
+    "display": false,
+    "shapes": []
+  },
+  "terrain": {
+    "grass": true,
+    "beach": true
+  },
+  "zIdx": 0,
+  "floor": {
+    "surfaces": [
+      {
+        "type": "concrete",
+        "collision": []
+      }
+    ],
+    "imgs": []
+  },
+  "ceiling": {
+    "zoomRegions": [],
+    "imgs": []
+  },
+  "mapObjects": [
+    {
+      "type": "bunker_chrys_sublevel_01v2",
+      "pos": {
+        "x": -18.6,
+        "y": -24.1
+      },
+      "scale": 1,
+      "ori": 0
+    }
+  ],
+  "__editorBasementOf": "greenhouse_v2_01"
+}

@@ -1,0 +1,1079 @@
+{
+  "type": "building",
+  "map": {
+    "display": true,
+    "color": 1995644,
+    "scale": 1,
+    "shapes": [
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -20.407198687614823,
+            "y": -30.97411589974763
+          },
+          "max": {
+            "x": 20.414155189723715,
+            "y": 30.981841436538616
+          }
+        },
+        "color": 2061181
+      },
+      {
+        "collider": {
+          "type": 0,
+          "pos": {
+            "x": 0,
+            "y": 0
+          },
+          "rad": 12
+        },
+        "color": 2394516
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": -6.5,
+            "y": -31
+          },
+          "max": {
+            "x": -3.5,
+            "y": 31
+          }
+        },
+        "color": 2590612
+      },
+      {
+        "collider": {
+          "type": 1,
+          "min": {
+            "x": 3.5,
+            "y": -31
+          },
+          "max": {
+            "x": 6.5,
+            "y": 31
+          }
+        },
+        "color": 2590612
+      },
+      {
+        "collider": {
+          "type": 0,
+          "pos": {
+            "x": 0,
+            "y": 0
+          },
+          "rad": 9
+        },
+        "color": 2061181
+      },
+      {
+        "collider": {
+          "type": 0,
+          "pos": {
+            "x": 0,
+            "y": 0
+          },
+          "rad": 5
+        },
+        "color": 2394005
+      }
+    ]
+  },
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "mapObstacleBounds": [
+    {
+      "type": 1,
+      "min": {
+        "x": -22.599999999999966,
+        "y": -34
+      },
+      "max": {
+        "x": 22.600000000000023,
+        "y": 32.900000000000034
+      }
+    },
+    {
+      "type": 1,
+      "min": {
+        "x": -24.899999999999977,
+        "y": 9.100000000000023
+      },
+      "max": {
+        "x": -19.899999999999977,
+        "y": 18.100000000000023
+      }
+    },
+    {
+      "type": 1,
+      "min": {
+        "x": 20.69999999999999,
+        "y": -9.300000000000011
+      },
+      "max": {
+        "x": 29.69999999999999,
+        "y": -4.300000000000011
+      }
+    },
+    {
+      "type": 1,
+      "min": {
+        "x": 18,
+        "y": -92.5
+      },
+      "max": {
+        "x": 41,
+        "y": -71
+      }
+    }
+  ],
+  "zIdx": 0,
+  "floor": {
+    "surfaces": [
+      {
+        "type": "tile",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -6.7999999999999545,
+              "y": -30.899999999999977
+            },
+            "max": {
+              "x": 6.800000000000011,
+              "y": 31
+            }
+          }
+        ]
+      },
+      {
+        "type": "house",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -2,
+              "y": -30.899999999999977
+            },
+            "max": {
+              "x": 2,
+              "y": 31
+            }
+          }
+        ]
+      },
+      {
+        "type": "concrete",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -20.399999999999977,
+              "y": 15.900000000000034
+            },
+            "max": {
+              "x": 20.400000000000034,
+              "y": 30.900000000000034
+            }
+          },
+          {
+            "type": 1,
+            "min": {
+              "x": -20.399999999999977,
+              "y": -30.899999999999977
+            },
+            "max": {
+              "x": 20.400000000000034,
+              "y": -15.5
+            }
+          },
+          {
+            "type": 1,
+            "min": {
+              "x": -20.399999999999977,
+              "y": -15.5
+            },
+            "max": {
+              "x": -17.299999999999955,
+              "y": 15.900000000000034
+            }
+          },
+          {
+            "type": 1,
+            "min": {
+              "x": 17.200000000000045,
+              "y": -15.5
+            },
+            "max": {
+              "x": 20.400000000000034,
+              "y": 15.900000000000034
+            }
+          },
+          {
+            "type": 1,
+            "min": {
+              "x": -12.199999999999989,
+              "y": -15.5
+            },
+            "max": {
+              "x": 12.100000000000023,
+              "y": -4.699999999999989
+            }
+          },
+          {
+            "type": 1,
+            "min": {
+              "x": -12.199999999999989,
+              "y": 4.7000000000000455
+            },
+            "max": {
+              "x": 12.100000000000023,
+              "y": 15.900000000000034
+            }
+          }
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-building-porch-01.img",
+        "pos": {
+          "x": 0,
+          "y": 32
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215,
+        "rot": 0
+      },
+      {
+        "sprite": "map-building-porch-01.img",
+        "pos": {
+          "x": 0,
+          "y": -32
+        },
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215,
+        "rot": 2
+      },
+      {
+        "sprite": "map-building-greenhouse-v2-floor-01.img",
+        "pos": {
+          "x": 0,
+          "y": 0
+        },
+        "rot": 0,
+        "scale": 0.53,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": -19.5,
+            "y": -30
+          },
+          "max": {
+            "x": 19.5,
+            "y": 30
+          }
+        },
+        "zoomOut": {
+          "type": 1,
+          "min": {
+            "x": -21.5,
+            "y": -32
+          },
+          "max": {
+            "x": 21.5,
+            "y": 32
+          }
+        },
+        "zoom": 44
+      }
+    ],
+    "vision": {
+      "dist": 7.5,
+      "width": 2.75,
+      "linger": 0.5,
+      "fadeRate": 6
+    },
+    "imgs": [
+      {
+        "sprite": "map-building-greenhouse-v2-ceiling-01.img",
+        "pos": {
+          "x": 0,
+          "y": 0
+        },
+        "rot": 0,
+        "scale": 0.53,
+        "alpha": 1,
+        "tint": 16777215,
+        "removeOnDamaged": true
+      }
+    ],
+    "destroy": {
+      "wallCount": 10,
+      "particle": "greenhouseBreak",
+      "particleCount": 60,
+      "residue": "",
+      "sound": "ceiling_break_02"
+    }
+  },
+  "mapObjects": [
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": -11.2,
+        "y": 30.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": -11.2,
+        "y": -30.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": -19.9,
+        "y": 10.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": -19.9,
+        "y": 0.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": -19.9,
+        "y": -19.9
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": -19.9,
+        "y": -9.9
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": 11.2,
+        "y": 30.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": 11.2,
+        "y": -30.5
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "house_door_05",
+      "pos": {
+        "x": 2,
+        "y": 30.65
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "house_door_05",
+      "pos": {
+        "x": -2,
+        "y": -30.65
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": -4.4,
+        "y": 25.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": -7,
+        "y": -8.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": -7,
+        "y": -13.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": -4.4,
+        "y": -25.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": 4.4,
+        "y": 25.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": 7,
+        "y": -8.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": 7,
+        "y": -13.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": 4.4,
+        "y": -25.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "barrel_01",
+      "pos": {
+        "x": -22.5,
+        "y": 16.2
+      },
+      "scale": 0.9,
+      "ori": 0
+    },
+    {
+      "type": "sandbags_02",
+      "pos": {
+        "x": -22.5,
+        "y": 12.2
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "sandbags_02",
+      "pos": {
+        "x": 23.5,
+        "y": -6.9
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "barrel_01",
+      "pos": {
+        "x": 27.5,
+        "y": -6.9
+      },
+      "scale": 0.9,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": -19.9,
+        "y": 20
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": 19.9,
+        "y": -19.9
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": 19.9,
+        "y": -9.9
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": 19.9,
+        "y": 0.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": 19.9,
+        "y": 10.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "glass_wall_10",
+      "pos": {
+        "x": 19.9,
+        "y": 20.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": -7,
+        "y": 13.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": -7,
+        "y": 8.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": 7,
+        "y": 13.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "planter_01": 1,
+        "planter_02": 1,
+        "planter_03": 1
+      },
+      "pos": {
+        "x": 7,
+        "y": 8.7
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul",
+      "pos": {
+        "x": -19.9,
+        "y": -27.45
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul_2",
+      "pos": {
+        "x": -18.3,
+        "y": -30.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul_2",
+      "pos": {
+        "x": -4.1,
+        "y": -30.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul_2",
+      "pos": {
+        "x": 4.1,
+        "y": -30.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul_2",
+      "pos": {
+        "x": 18.3,
+        "y": -30.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul",
+      "pos": {
+        "x": 19.9,
+        "y": -27.45
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul",
+      "pos": {
+        "x": 19.9,
+        "y": 27.55
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul_2",
+      "pos": {
+        "x": 18.263,
+        "y": 30.495
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul_2",
+      "pos": {
+        "x": 4.063,
+        "y": 30.495
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul_2",
+      "pos": {
+        "x": -4.095,
+        "y": 30.495
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul_2",
+      "pos": {
+        "x": -18.295,
+        "y": 30.495
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_wall_invul",
+      "pos": {
+        "x": -19.9,
+        "y": 27.55
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "tree_interior_01",
+      "pos": {
+        "x": -12.5,
+        "y": 0
+      },
+      "scale": 1.2,
+      "ori": 0
+    },
+    {
+      "type": "tree_interior_01",
+      "pos": {
+        "x": 12.5,
+        "y": 0
+      },
+      "scale": 1.2,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bush_01": 3,
+        "bush_07x": 1,
+        "bush_03": 1
+      },
+      "pos": {
+        "x": -14.8,
+        "y": 13.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bush_01": 3,
+        "bush_07x": 1,
+        "bush_03": 1
+      },
+      "pos": {
+        "x": -14.8,
+        "y": 8.7
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bush_01": 3,
+        "bush_07x": 1,
+        "bush_03": 1
+      },
+      "pos": {
+        "x": 14.8,
+        "y": 8.7
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bush_01": 3,
+        "bush_07x": 1,
+        "bush_03": 1
+      },
+      "pos": {
+        "x": 14.8,
+        "y": 13.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bush_01": 3,
+        "bush_07x": 1,
+        "bush_03": 1
+      },
+      "pos": {
+        "x": -14.8,
+        "y": -8.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bush_01": 3,
+        "bush_07x": 1,
+        "bush_03": 1
+      },
+      "pos": {
+        "x": -14.8,
+        "y": -13.3
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bush_01": 3,
+        "bush_07x": 1,
+        "bush_03": 1
+      },
+      "pos": {
+        "x": 14.8,
+        "y": -8.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bush_01": 3,
+        "bush_07x": 1,
+        "bush_03": 1
+      },
+      "pos": {
+        "x": 14.8,
+        "y": -13.3
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_column",
+      "pos": {
+        "x": -9.7,
+        "y": 25.35
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_column",
+      "pos": {
+        "x": 9.7,
+        "y": 25.35
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_column",
+      "pos": {
+        "x": -9.7,
+        "y": -25.35
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "custom_wall_greenhouse_column",
+      "pos": {
+        "x": 9.7,
+        "y": -25.35
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bookshelf_01": 1,
+        "bookshelf_02": 1
+      },
+      "pos": {
+        "x": 15.2,
+        "y": -28.4
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": {
+        "bookshelf_01": 1,
+        "bookshelf_02": 1
+      },
+      "pos": {
+        "x": 15.2,
+        "y": 28.4
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": {
+        "bookshelf_01": 1,
+        "bookshelf_02": 1
+      },
+      "pos": {
+        "x": -15.2,
+        "y": 28.4
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": {
+        "chair_01": 1,
+        "barrel_02": 1
+      },
+      "pos": {
+        "x": -17.2,
+        "y": 22.4
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": {
+        "chair_01": 1,
+        "barrel_02": 1,
+        "crate_01": 1
+      },
+      "pos": {
+        "x": 16.2,
+        "y": 24.4
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "pot_03": 5,
+        "pot_03b": 1,
+        "pot_03c": 0.1
+      },
+      "pos": {
+        "x": -4.9,
+        "y": -4.3
+      },
+      "scale": 1,
+      "ori": 3
+    },
+    {
+      "type": {
+        "pot_03": 5,
+        "pot_03b": 1,
+        "pot_03c": 0.1
+      },
+      "pos": {
+        "x": 4.9,
+        "y": 4.3
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "loot_item__helmet03_moon__x1",
+      "pos": {
+        "x": 0.152,
+        "y": 0.011
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bunker_chrys_stairs_01",
+      "pos": {
+        "x": -14.9,
+        "y": -25.4
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bunker_chrys_stairs_01",
+      "pos": {
+        "x": 29.5,
+        "y": -83.4
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "tree_01",
+      "pos": {
+        "x": 24.6,
+        "y": -85.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "tree_01",
+      "pos": {
+        "x": 34,
+        "y": -85.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "tree_01",
+      "pos": {
+        "x": 29.6,
+        "y": -77.8
+      },
+      "scale": 1,
+      "ori": 0
+    }
+  ]
+}

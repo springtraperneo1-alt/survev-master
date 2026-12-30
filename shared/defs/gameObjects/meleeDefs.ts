@@ -1657,6 +1657,16 @@ const SkinDefs: Record<string, MeleeDef> = {
         name: "Trench Spade",
         noPotatoSwap: false,
     }),
+    spade_gardening: defineMeleeSkin("spade", {
+        name: "Gardening Spade",
+        noPotatoSwap: false,
+        lootImg: {
+            sprite: "loot-melee-spade-gardening.img",
+        },
+        worldImg: {
+            sprite: "loot-melee-spade-gardening.img",
+        },
+    }),
     warhammer_tank: defineMeleeSkin("stonehammer", {
         name: "Panzerhammer",
         damage: 64,

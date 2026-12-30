@@ -87,7 +87,7 @@ export interface BuildingDef {
     }>;
     puzzle?: {
         name: string;
-        completeUseType: string;
+        completeUseType: string | string[];
         completeOffDelay: number;
         completeUseDelay: number;
         errorResetDelay: number;

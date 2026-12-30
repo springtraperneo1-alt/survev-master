@@ -470,13 +470,13 @@ export class WeaponManager {
         }
 
         if (this.player.hasPerk("trigger_happy") 
-            && itemDef.pistol) {
+            && itemDef.fireDelay <= 0.5 && itemDef.fireMode == "single") {
                 itemDef.hasAltFire = true
                 itemDef.altFireMode = "auto"
                 itemDef.altFireDelayMode2 = itemDef.fireDelay
                 this.altFireActive = true
         } else if (!this.player.hasPerk("trigger_happy")  
-            && itemDef.pistol) {
+            && itemDef.fireDelay <= 0.5 && itemDef.fireMode == "single") {
                 this.altFireActive = false
         }
 

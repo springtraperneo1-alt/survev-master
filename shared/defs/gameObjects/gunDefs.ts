@@ -3053,10 +3053,10 @@ export const BaseDefs: Record<string, GunDef> = {
             sprite: "gun-aras12-top.img",
             scale: { x: 0.5, y: 0.5 },
             tint: 0xffffff,
-            leftHandOffset: { x: 7, y: 0 },
+            leftHandOffset: { x: 9, y: 5 },
             recoil: 1.33,
             magImg: {
-                sprite: "gun-m249-bot-01.img",
+                sprite: "gun-aras12-bot-01.img",
                 pos: { x: 0, y: -15.5 },
             },
         },

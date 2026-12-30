@@ -5,6 +5,7 @@ export const FactionAtlas: AtlasDef = {
     compress: true,
     images: [
         "map/map-building-bridge-xlg-floor.svg",
+        "map/map-building-bridge-xlg-floor-test.svg",
 
         ...BuildingSprites.greenhouse,
         ...BuildingSprites.bunker_chrys,

@@ -76,6 +76,8 @@ export const BuildingSprites = {
     greenhouse: [
         "map/map-building-greenhouse-ceiling-01.svg",
         "map/map-building-greenhouse-floor-01.svg",
+        "map/map-building-greenhouse-v2-floor-01.svg",
+        "map/map-building-greenhouse-v2-ceiling-01.svg",
         "map/map-planter-01.svg",
         "map/map-planter-02.svg",
         "map/map-planter-03.svg",
@@ -330,6 +332,17 @@ export const BuildingSprites = {
         "map/map-bunker-chrys-compartment-floor-02a.svg",
         "map/map-bunker-chrys-compartment-floor-02b.svg",
         "map/map-bunker-chrys-compartment-floor-03a.svg",
+
+        "map/map-bunker-chrys-v2-compartment-floor-01.svg",
+        "map/map-bunker-chrys-v2-compartment-floor-02.svg",
+        "map/map-bunker-chrys-v2-compartment-floor-02a.svg",
+        "map/map-bunker-chrys-v2-compartment-floor-02b.svg",
+        "map/map-bunker-chrys-v2-compartment-floor-03.svg",
+
+        "map/map-bunker-chrys-v2-compartment-ceiling-03.svg",
+        "map/map-bunker-chrys-v2-compartment-ceiling-02a.svg",
+        "map/map-bunker-chrys-v2-compartment-ceiling-02b.svg",
+        "map/map-bunker-chrys-v2-compartment-ceiling-01.svg",
     ],
 
     bunker_eye: [

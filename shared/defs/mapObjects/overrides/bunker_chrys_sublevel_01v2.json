@@ -1,0 +1,425 @@
+{
+  "type": "building",
+  "map": {
+    "display": false,
+    "color": 6707790,
+    "scale": 1
+  },
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "zIdx": 1,
+  "floor": {
+    "surfaces": [
+      {
+        "type": "brick",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -2.599999999999966,
+              "y": -19.099999999999966
+            },
+            "max": {
+              "x": 25.5,
+              "y": 4.7000000000000455
+            }
+          }
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-bunker-chrys-v2-compartment-floor-02a.img",
+        "pos": {
+          "x": 11,
+          "y": -7.2
+        },
+        "rot": 0,
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": -3.5,
+            "y": -21
+          },
+          "max": {
+            "x": 25.5,
+            "y": -4.7999999999999545
+          }
+        }
+      },
+      {
+        "noZoom": true,
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": 8.5,
+            "y": -4.699999999999989
+          },
+          "max": {
+            "x": 22.700000000000045,
+            "y": 4.600000000000023
+          }
+        }
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-bunker-chrys-v2-compartment-ceiling-02a.img",
+        "pos": {
+          "x": 11,
+          "y": -7.2
+        },
+        "rot": 0,
+        "scale": 0.5,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "puzzle": {
+    "name": "bunker_chrys_01",
+    "completeUseType": "lab_door_chrys",
+    "completeOffDelay": 1,
+    "completeUseDelay": 2,
+    "errorResetDelay": 1,
+    "pieceResetDelay": 10,
+    "sound": {
+      "fail": "door_error_01",
+      "complete": "none"
+    }
+  },
+  "mapObjects": [
+    {
+      "type": "concrete_wall_ext_5",
+      "pos": {
+        "x": 3.7,
+        "y": 2.8
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "metal_wall_ext_thicker_26",
+      "pos": {
+        "x": -4,
+        "y": -8.4
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "metal_wall_ext_thicker_9",
+      "pos": {
+        "x": 0.7,
+        "y": -0.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "metal_wall_ext_thicker_19",
+      "pos": {
+        "x": 24,
+        "y": 0
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "metal_wall_ext_thicker_25",
+      "pos": {
+        "x": 10,
+        "y": -20.4
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "metal_wall_ext_thicker_8",
+      "pos": {
+        "x": 24,
+        "y": -17.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "locker_01",
+      "pos": {
+        "x": -2.5,
+        "y": -8.35
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "locker_03",
+      "pos": {
+        "x": -2.5,
+        "y": -11.75
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "barrel_01",
+      "pos": {
+        "x": -0.4,
+        "y": -16.9
+      },
+      "scale": 0.9,
+      "ori": 0
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": 9,
+        "y": -8.7
+      },
+      "scale": 0.8,
+      "ori": 0
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": 11.5,
+        "y": -12.7
+      },
+      "scale": 0.8,
+      "ori": 0
+    },
+    {
+      "type": "switch_01",
+      "pos": {
+        "x": 22.6,
+        "y": -0.55
+      },
+      "scale": 1,
+      "ori": 3,
+      "puzzlePiece": "ichi"
+    },
+    {
+      "type": "switch_01",
+      "pos": {
+        "x": 22.6,
+        "y": -3.55
+      },
+      "scale": 1,
+      "ori": 3,
+      "puzzlePiece": "shi"
+    },
+    {
+      "type": "switch_01",
+      "pos": {
+        "x": 8.4,
+        "y": -0.55
+      },
+      "scale": 1,
+      "ori": 1,
+      "puzzlePiece": "ni"
+    },
+    {
+      "type": "switch_01",
+      "pos": {
+        "x": 8.4,
+        "y": -3.55
+      },
+      "scale": 1,
+      "ori": 1,
+      "puzzlePiece": "san"
+    },
+    {
+      "type": "lab_door_chrys",
+      "pos": {
+        "x": 24.7,
+        "y": -9.5
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "metal_wall_ext_thicker_9",
+      "pos": {
+        "x": 6.7,
+        "y": -0.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "metal_wall_ext_thicker_9",
+      "pos": {
+        "x": -1.5,
+        "y": -0.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "metal_wall_ext_thicker_9",
+      "pos": {
+        "x": 7,
+        "y": -0.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "metal_wall_ext_thicker_9",
+      "pos": {
+        "x": 7,
+        "y": 8.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "metal_wall_ext_thicker_26",
+      "pos": {
+        "x": 12.6,
+        "y": 6.1
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "crate_01",
+      "pos": {
+        "x": 13.1,
+        "y": -8.7
+      },
+      "scale": 0.8,
+      "ori": 0
+    },
+    {
+      "type": "decal_pipes_02",
+      "pos": {
+        "x": 0.9,
+        "y": -16.5
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": {
+        "bookshelf_01": 1,
+        "bookshelf_02": 1
+      },
+      "pos": {
+        "x": 21.5,
+        "y": -11.6
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "sink_01",
+      "pos": {
+        "x": 13.9,
+        "y": 3.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "refrigerator_01",
+      "pos": {
+        "x": 10.2,
+        "y": 3.1
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "table_01",
+      "pos": {
+        "x": 20,
+        "y": 2.5
+      },
+      "scale": 1,
+      "ori": 2
+    },
+    {
+      "type": "chair_02",
+      "pos": {
+        "x": 21.200000000000045,
+        "y": -6.399999999999977
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": {
+        "planter_03": 1,
+        "planter_02": 1,
+        "planter_01": 1
+      },
+      "pos": {
+        "x": 8.1,
+        "y": -17
+      },
+      "scale": 0.8,
+      "ori": 1
+    },
+    {
+      "type": {
+        "planter_03": 1,
+        "planter_02": 1,
+        "planter_01": 1
+      },
+      "pos": {
+        "x": 15.1,
+        "y": -17
+      },
+      "scale": 0.8,
+      "ori": 1
+    },
+    {
+      "type": "decal_barrel_explosion",
+      "pos": {
+        "x": -0.7,
+        "y": -6.3
+      },
+      "scale": 1,
+      "ori": 1
+    },
+    {
+      "type": "bunker_chrys_compartment_01v2",
+      "pos": {
+        "x": 48.133,
+        "y": 2.848
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "loot_item__spade_gardening__x1",
+      "pos": {
+        "x": 20.5,
+        "y": -17
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "bunker_chrys_compartment_02v2",
+      "pos": {
+        "x": 48.131,
+        "y": 57.14
+      },
+      "scale": 1,
+      "ori": 0
+    }
+  ]
+}

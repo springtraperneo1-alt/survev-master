@@ -1987,12 +1987,10 @@ const Sounds: Record<string, Record<string, SoundDef>> = {
         vault_change_02: {
             path: "audio/sfx/vault_change_02.mp3",
             volume: 1,
-            preload: false,
         },
         vault_change_03: {
             path: "audio/sfx/vault_change_03.mp3",
             volume: 1,
-            preload: false,
         },
         cell_control_01: {
             path: "audio/sfx/cell_control_01.mp3",
@@ -2000,6 +1998,10 @@ const Sounds: Record<string, Record<string, SoundDef>> = {
         },
         cell_control_02: {
             path: "audio/sfx/cell_control_02.mp3",
+            volume: 1,
+        },
+        cell_control_03: {
+            path: "audio/sfx/cell_control_03.mp3",
             volume: 1,
         },
         plane_01: {
@@ -2048,7 +2050,6 @@ const Sounds: Record<string, Record<string, SoundDef>> = {
             path: "audio/sfx/watering_01.mp3",
             volume: 1,
             maxInstances: 3,
-            preload: false,
         },
         piano_02: {
             path: "audio/sfx/piano_02.mp3",
@@ -2098,12 +2099,10 @@ const Sounds: Record<string, Record<string, SoundDef>> = {
         log_05: {
             path: "audio/sfx/log_05.mp3",
             volume: 1,
-            preload: false,
         },
         log_06: {
             path: "audio/sfx/log_06.mp3",
             volume: 1,
-            preload: false,
         },
         log_11: {
             path: "audio/sfx/log_11.mp3",

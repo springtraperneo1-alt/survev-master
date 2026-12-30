@@ -1,0 +1,14 @@
+{
+  "type": "loot_spawner",
+  "loot": [
+    {
+      "type": "helmet03_moon",
+      "count": 1
+    }
+  ],
+  "__editorSynth": true,
+  "__editorItemSpawn": {
+    "item": "helmet03_moon",
+    "count": 1
+  }
+}
