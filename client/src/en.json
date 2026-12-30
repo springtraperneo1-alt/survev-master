@@ -972,6 +972,8 @@
   "game-self_revive-desc": "You can revive yourself when downed.</br>Gain bonus health, small amount of adrenaline, and a short burst of speed upon being revived, or reviving other players.</br>When reviving other players, you restore small portion of your health and adrenaline.",
   "game-unyielding": "Unyielding",
   "game-unyielding-desc": "You're able to fight back with your melee weapon while downed.",
+  "game-ammunity": "Ammunity",
+  "game-ammunity-desc": "Ammo-specific bonuses granted by perks affects all types of guns.</br>Excludes damage bonuses and penalties.",
   "game-bonus_9mm": "9mm Overpressure",
   "game-bonus_9mm-desc": "9mm bullets have increased speed, range and damage, but also increased spread.",
   "game-bonus_762": "7.62mm Amplification",

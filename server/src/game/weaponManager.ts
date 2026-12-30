@@ -1052,6 +1052,18 @@ export class WeaponManager {
             weapon.cooldown *= fireDelayMult
         }
 
+        if (this.player.hasPerk("ammunity")) {
+            if (this.player.hasPerk("bonus_556")) {
+                fireDelayMult *= PerkProperties.bonus_556.firerateMult
+                weapon.cooldown *= fireDelayMult
+            }
+
+            if (this.player.hasPerk("bonus_45")) {
+                fireDelayMult *= PerkProperties.bonus_45.firerateMult
+                weapon.cooldown *= fireDelayMult
+            }
+        }
+
         if (this.player.hasteType == GameConfig.HasteType.Stimulants) {
             fireDelayMult *= 0.85
             weapon.cooldown *= fireDelayMult
@@ -1298,10 +1310,35 @@ export class WeaponManager {
             distanceMult = PerkProperties.bonus_12g.distanceMult;
         }
 
+        if (this.player.hasPerk("ammunity")) {
+            if (this.player.hasPerk("bonus_9mm")) {
+                speedMult *= PerkProperties.bonus_9mm.speedMult;
+                distanceMult *= PerkProperties.bonus_9mm.distanceMult;
+            }
+
+            if (this.player.hasPerk("bonus_762")) {
+                spread *= PerkProperties.bonus_762.spreadMul;
+                speedMult *= PerkProperties.bonus_762.speedMult;
+                distanceMult *= PerkProperties.bonus_762.distanceMult;
+            }
+
+            if (this.player.hasPerk("bonus_556")) {
+                distanceMult *= PerkProperties.bonus_556.distanceMult;
+            }
+
+            if (this.player.hasPerk("bonus_45")) {
+                speedMult *= PerkProperties.bonus_45.speedMul;
+            }
+
+            if (this.player.hasPerk("bonus_12g")) {
+                spread *= PerkProperties.bonus_12g.spreadMul;
+            }
+        }
+
         if (this.player.hasPerk("bonus_assault_plus")) {
             spread *= PerkProperties.bonus_assault_plus.spreadMul;
-            speedMult = PerkProperties.bonus_assault_plus.speedMul;
-            distanceMult = PerkProperties.bonus_assault_plus.distanceMult;
+            speedMult *= PerkProperties.bonus_assault_plus.speedMul;
+            distanceMult *= PerkProperties.bonus_assault_plus.distanceMult;
         }
 
         if (this.altFireActive){
@@ -1360,7 +1397,16 @@ export class WeaponManager {
             ? jitter + Math.pow(currentAmmo, 1.35) * 0.015 
             : jitter;
 
-        let extraPelletCount = itemDef.ammo === "12gauge" && this.player.hasPerk("bonus_12g") ? Math.ceil(bulletCount * PerkProperties.bonus_12g.pelletsMult) : 0;
+        let extraPelletCount = 0;
+
+        if (itemDef.ammo === "12gauge" && this.player.hasPerk("bonus_12g")) {
+            extraPelletCount = Math.ceil(bulletCount * PerkProperties.bonus_12g.pelletsMult)
+        }
+
+        if (this.player.hasPerk("ammunity") && this.player.hasPerk("bonus_12g")) {
+            extraPelletCount = Math.ceil(bulletCount * PerkProperties.bonus_12g.pelletsMult)
+        }
+
         const expendAllAmmo = itemDef.specialRule === "expendAllAmmo";
         
         const finalBulletCount = expendAllAmmo ? currentAmmo : bulletCount + extraPelletCount;
