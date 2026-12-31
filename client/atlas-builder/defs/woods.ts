@@ -21,7 +21,6 @@ export const WoodsAtlas: AtlasDef = {
         "map/map-crate-01x.svg",
         "map/map-crate-02x.svg",
         "map/map-crate-03x.svg",
-        "map/map-crate-19.svg",
 
         "map/map-snowball-res.svg",
 

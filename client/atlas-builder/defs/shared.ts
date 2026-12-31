@@ -113,6 +113,7 @@ export const SharedAtlas: AtlasDef = {
 
         "map/map-crate-01.svg",
         "map/map-crate-02.svg",
+        "map/map-crate-02f.svg",
         "map/map-crate-02sv.svg",
         "map/map-crate-03.svg",
         "map/map-crate-04.svg",
@@ -127,7 +128,10 @@ export const SharedAtlas: AtlasDef = {
         "map/map-crate-13.svg",
         "map/map-crate-14.svg",
         "map/map-crate-14a.svg",
+        "map/map-crate-18.svg",
+        "map/map-crate-19.svg",
         "map/map-crate-20.svg",
+        "map/map-crate-22.svg",
         "map/map-crate-23.svg",
         "map/map-crate-mil-01.svg",
         "map/map-crate-mil-02.svg",
@@ -136,6 +140,14 @@ export const SharedAtlas: AtlasDef = {
         "map/map-crate-mil-05.svg",
         "map/map-crate-res-01.svg",
         "map/map-crate-res-03.svg",
+        
+        "map/map-class-crate-assault.svg",
+        "map/map-class-crate-demo.svg",
+        "map/map-class-crate-healer.svg",
+        "map/map-class-crate-res-01.svg",
+        "map/map-class-crate-scout.svg",
+        "map/map-class-crate-sniper.svg",
+        "map/map-class-crate-tank.svg",
 
         "map/map-decal-club-01.svg",
         "map/map-decal-club-02.svg",

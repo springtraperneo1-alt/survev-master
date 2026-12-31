@@ -384,6 +384,7 @@ export const Main: MapDef = {
         ],
         tier_lmgs: [
             { name: "dp28", count: 1, weight: 2 }, // ?
+            { name: "imbel", count: 1, weight: 1.5 }, // ?
             { name: "bar", count: 1, weight: 1.5 }, // ?
             { name: "qbb97", count: 1, weight: 0.5 }, // ?
             { name: "m249", count: 1, weight: 0.05 }, // ?
@@ -889,6 +890,13 @@ export const Main: MapDef = {
             { name: "m9", count: 1, weight: 0.01 },
         ],
         tier_knives: [],
+        tier_mil_crate_winter: [
+            { name: "ots38_dual", count: 1, weight: 8 },
+            { name: "svd_winter", count: 1, weight: 3 },
+            { name: "garand", count: 1, weight: 2 },
+            { name: "sv98_winter", count: 1, weight: 0.8 },
+            { name: "awc_winter", count: 1, weight: 0.08 },
+        ],
     },
     mapGen: {
         map: {

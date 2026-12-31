@@ -1,0 +1,105 @@
+{
+  "type": "building",
+  "map": {
+    "display": true,
+    "shapes": []
+  },
+  "terrain": {
+    "grass": true,
+    "beach": false
+  },
+  "zIdx": 0,
+  "mapObstacleBounds": [
+    {
+      "type": 1,
+      "min": {
+        "x": -10,
+        "y": -8
+      },
+      "max": {
+        "x": 10,
+        "y": 8
+      }
+    }
+  ],
+  "floor": {
+    "surfaces": [
+      {
+        "type": "grass",
+        "collision": [
+          {
+            "type": 1,
+            "min": {
+              "x": -10,
+              "y": -8
+            },
+            "max": {
+              "x": 10,
+              "y": 8
+            }
+          }
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "sprite": "map-wheel-control-patch-floor-03b.img",
+        "pos": {
+          "x": -0.525,
+          "y": 0.09
+        },
+        "rot": 0,
+        "scale": 0.535,
+        "alpha": 1,
+        "tint": 16777215
+      }
+    ]
+  },
+  "ceiling": {
+    "zoomRegions": [
+      {
+        "zoomIn": {
+          "type": 1,
+          "min": {
+            "x": -10,
+            "y": -8
+          },
+          "max": {
+            "x": 10,
+            "y": 8
+          }
+        },
+        "zoomOut": {
+          "type": 1,
+          "min": {
+            "x": -12,
+            "y": -10
+          },
+          "max": {
+            "x": 12,
+            "y": 10
+          }
+        }
+      }
+    ],
+    "imgs": []
+  },
+  "mapObjects": [
+    {
+      "type": {
+        "class_crate_common_assault": 1,
+        "class_crate_common_healer": 1,
+        "class_crate_common_scout": 1,
+        "class_crate_common_sniper": 1,
+        "class_crate_common_tank": 1,
+        "class_crate_common_demo": 1
+      },
+      "pos": {
+        "x": -4.5,
+        "y": -0.9
+      },
+      "scale": 1,
+      "ori": 1
+    }
+  ]
+}

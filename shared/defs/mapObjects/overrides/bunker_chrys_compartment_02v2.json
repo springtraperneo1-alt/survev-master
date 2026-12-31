@@ -9,7 +9,6 @@
     "grass": true,
     "beach": false
   },
-  "zIdx": 2,
   "floor": {
     "surfaces": [
       {
@@ -129,7 +128,7 @@
     ],
     "imgs": [
       {
-        "sprite": "map-bunker-chrys-v2-compartment-floor-03.img",
+        "sprite": "map-bunker-chrys-v2-compartment-floor-03a.img",
         "pos": {
           "x": 0,
           "y": 21
@@ -779,6 +778,63 @@
       "pos": {
         "x": 9,
         "y": 1.5
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "case_06",
+      "pos": {
+        "x": 0,
+        "y": 38
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bunker_chrys_wheelpatch_01a": 1,
+        "bunker_chrys_wheelpatch_01b": 1,
+        "bunker_chrys_wheelpatch_01c": 1
+      },
+      "pos": {
+        "x": 0,
+        "y": 47.95
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bunker_chrys_wheelpatch_02a": 1,
+        "bunker_chrys_wheelpatch_02b": 1,
+        "bunker_chrys_wheelpatch_02c": 1
+      },
+      "pos": {
+        "x": -9.448,
+        "y": 38.49
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": "loot_tier_scopes_sniper",
+      "pos": {
+        "x": 0,
+        "y": 30
+      },
+      "scale": 1,
+      "ori": 0
+    },
+    {
+      "type": {
+        "bunker_chrys_wheelpatch_03a": 1,
+        "bunker_chrys_wheelpatch_03b": 1,
+        "bunker_chrys_wheelpatch_03c": 1
+      },
+      "pos": {
+        "x": 10.203,
+        "y": 38.948
       },
       "scale": 1,
       "ori": 0

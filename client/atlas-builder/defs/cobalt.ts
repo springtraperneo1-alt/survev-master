@@ -10,13 +10,6 @@ export const CobaltAtlas: AtlasDef = {
         ...BuildingSprites.bunker_twins,
 
         "map/map-class-crate-03.svg",
-        "map/map-class-crate-assault.svg",
-        "map/map-class-crate-demo.svg",
-        "map/map-class-crate-healer.svg",
-        "map/map-class-crate-res-01.svg",
-        "map/map-class-crate-scout.svg",
-        "map/map-class-crate-sniper.svg",
-        "map/map-class-crate-tank.svg",
         "map/map-class-shell-01a.svg",
         "map/map-class-shell-01b.svg",
         "map/map-class-shell-02a.svg",

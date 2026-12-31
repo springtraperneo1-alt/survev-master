@@ -338,11 +338,22 @@ export const BuildingSprites = {
         "map/map-bunker-chrys-v2-compartment-floor-02a.svg",
         "map/map-bunker-chrys-v2-compartment-floor-02b.svg",
         "map/map-bunker-chrys-v2-compartment-floor-03.svg",
+        "map/map-bunker-chrys-v2-compartment-floor-03a.svg",
 
         "map/map-bunker-chrys-v2-compartment-ceiling-03.svg",
         "map/map-bunker-chrys-v2-compartment-ceiling-02a.svg",
         "map/map-bunker-chrys-v2-compartment-ceiling-02b.svg",
         "map/map-bunker-chrys-v2-compartment-ceiling-01.svg",
+
+        "map/map-wheel-control-patch-floor-01a.svg",
+        "map/map-wheel-control-patch-floor-01b.svg",
+        "map/map-wheel-control-patch-floor-01c.svg",
+        "map/map-wheel-control-patch-floor-02a.svg",
+        "map/map-wheel-control-patch-floor-02b.svg",
+        "map/map-wheel-control-patch-floor-02c.svg",
+        "map/map-wheel-control-patch-floor-03a.svg",
+        "map/map-wheel-control-patch-floor-03b.svg",
+        "map/map-wheel-control-patch-floor-03c.svg",
     ],
 
     bunker_eye: [

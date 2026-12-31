@@ -13726,6 +13726,14 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
         img: { sprite: "map-crate-19.img" },
         sound: { explode: "crate_break_01" },
     }),
+    crate_19a: createCrate({
+        health: 140,
+        loot: [tierLoot("tier_lmgs", 1, 3), tierLoot("tier_surviv", 2, 3)],
+        map: { display: true, color: 0x44ab00, scale: 0.875 },
+        terrain: { grass: true, beach: false },
+        img: { sprite: "map-crate-19.img" },
+        sound: { explode: "crate_break_01" },
+    }),
     crate_20: createCrate({
         collision: collider.createAabbExtents(v2.create(0, 0), v2.create(1.7, 1.7)),
         health: 75,
@@ -14417,6 +14425,15 @@ export const MapObjectDefs: Record<string, MapObjectDef> = {
         collision: collider.createAabbExtents(v2.create(0, 0), v2.create(2.7, 1.25)),
         health: 100,
         loot: [autoLoot("ots38_dual", 1), autoLoot("outfitWhite", 1)], // TODO: Remove Arctic Avenger when the survevr pass is added.
+        map: { display: false },
+        terrain: { grass: true, beach: true },
+        img: { sprite: "map-crate-mil-03.img" },
+        sound: { explode: "crate_break_01" },
+    }),
+    mil_crate_03a: createCrate({
+        collision: collider.createAabbExtents(v2.create(0, 0), v2.create(2.7, 1.25)),
+        health: 100,
+        loot: [tierLoot("tier_mil_crate_winter", 1, 1), autoLoot("outfitSpetsnaz", 1)], // TODO: Remove Arctic Avenger when the survevr pass is added.
         map: { display: false },
         terrain: { grass: true, beach: true },
         img: { sprite: "map-crate-mil-03.img" },

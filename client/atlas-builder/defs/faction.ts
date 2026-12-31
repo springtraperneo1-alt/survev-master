@@ -16,9 +16,6 @@ export const FactionAtlas: AtlasDef = {
         // 50v50 main bridge only
         "map/map-complex-warehouse-floor-04.svg",
 
-        "map/map-crate-02f.svg",
-        "map/map-crate-22.svg",
-
         "map/map-statue-01.svg",
         "map/map-statue-top-01.svg",
         "map/map-statue-top-02.svg",
